@@ -1,0 +1,888 @@
+{
+  "title": "Tungguin, Ya?",
+  "style": "Dua robot enamel di peron malam yang basah. Lampu jingga dari atap memantul di lantai biru. Mata LED dan tangan membawa emosi.",
+  "question": "Kenapa Piko yang sudah unggul malah mengerem?",
+  "size": [
+    432,
+    768
+  ],
+  "fps": 24,
+  "studio": {
+    "actors": {
+      "Piko": {
+        "side": -1,
+        "shell": "FF931F",
+        "accent": "EE3D2C",
+        "led": "FFE684",
+        "crest": "leaf",
+        "scale": 0.85,
+        "pitch": 1.195,
+        "pace": 1.04
+      },
+      "Nara": {
+        "side": 1,
+        "shell": "16B6BB",
+        "accent": "FA503A",
+        "led": "7CFEFF",
+        "crest": "orb",
+        "scale": 1,
+        "pitch": 0.905,
+        "pace": 1.02
+      }
+    },
+    "series": "Langit",
+    "episode": 2,
+    "seed": 12,
+    "title_frames": 0,
+    "fade": 0,
+    "rain": 0.56,
+    "socket": [
+      0,
+      -0.43,
+      0.93
+    ],
+    "set": "platform",
+    "floor": "384062"
+  },
+  "cast": {
+    "Piko": {
+      "look": "Robot mungil jingga berkuncup dua.",
+      "voice": "piko",
+      "direction": "Suara ringan, semula mencari kata lalu mantap."
+    },
+    "Nara": {
+      "look": "Kakak toska dengan antena bulat.",
+      "voice": "nara",
+      "direction": "Suara hangat agak rendah, bertanya dengan lembut."
+    }
+  },
+  "story": {
+    "sambungan": "Potong ke bagian peron di depan mereka. Piko sudah unggul, tetapi enggan meninggalkan kakaknya demi menang.",
+    "penonton": "Melihat Piko mengerem saat masih memimpin sebelum mendengar alasannya.",
+    "Piko": "Sudah memutuskan untuk menunggu saat menoleh ke kanan. Ia belum tahu apakah Nara mau melakukan hal yang sama.",
+    "Nara": "Melihat Piko berhenti. Baru memahami maksudnya setelah mendengar awal aturan.",
+    "akhir": "Dua magnet menempel. Tak satu pun bar daya berpindah."
+  },
+  "initial": {
+    "Piko.power": 2,
+    "Nara.power": 2,
+    "together": false,
+    "race": true,
+    "menunggu": false,
+    "usul": false,
+    "tawaran": false,
+    "sepakat_lisan": false,
+    "janji": ""
+  },
+  "shots": [
+    {
+      "id": "Rem",
+      "frames": 72,
+      "cast": [
+        "Piko",
+        "Nara"
+      ],
+      "camera": "Bidikan lebar dari depan di ujung peron. Keduanya masuk dari kanan, masih melaju ke kiri.",
+      "action": "Piko mengerem lebih dulu. Ia menoleh ke kanan. Nara menyusul, berhenti di sisinya dan memiringkan kepala.",
+      "check": "Piko tetap di kiri. Nara sudah tampak sebelum mulai bertanya. Kedua indikator tetap dua bar.",
+      "need": {
+        "Piko.power": 2,
+        "Nara.power": 2,
+        "together": false,
+        "race": true
+      },
+      "set": {
+        "race": false,
+        "menunggu": true
+      },
+      "plant": [
+        "rem"
+      ],
+      "pay": [],
+      "stage": {
+        "cam": [
+          0,
+          0,
+          1.25,
+          8.52,
+          0,
+          0.16,
+          48,
+          1.65,
+          -0.14
+        ],
+        "focus": [],
+        "pose": {
+          "Piko": {
+            "y": 0.0,
+            "z": [
+              [
+                0,
+                0.6
+              ],
+              [
+                21,
+                0.17
+              ],
+              [
+                30,
+                0.22
+              ]
+            ],
+            "lean": 0.0,
+            "bank": [
+              [
+                0,
+                -23
+              ],
+              [
+                14,
+                9
+              ],
+              [
+                24,
+                0
+              ]
+            ],
+            "turn": [
+              [
+                0,
+                -72
+              ],
+              [
+                25,
+                0
+              ]
+            ],
+            "nod": [
+              [
+                0,
+                9
+              ],
+              [
+                25,
+                -7
+              ]
+            ],
+            "tilt": 0,
+            "yaw": [
+              [
+                0,
+                0
+              ],
+              [
+                11,
+                3
+              ],
+              [
+                26,
+                20
+              ]
+            ],
+            "awake": 1,
+            "boost": [
+              [
+                0,
+                1
+              ],
+              [
+                18,
+                0
+              ]
+            ],
+            "surprise": [
+              [
+                0,
+                0.12
+              ],
+              [
+                17,
+                0.34
+              ],
+              [
+                40,
+                0.05
+              ]
+            ],
+            "smile": [
+              [
+                0,
+                1
+              ],
+              [
+                32,
+                0.47
+              ]
+            ],
+            "look": [
+              [
+                0,
+                0
+              ],
+              [
+                11,
+                1
+              ]
+            ],
+            "energy": 2,
+            "wave": 0,
+            "reach": 0,
+            "x": [
+              [
+                0,
+                1.04
+              ],
+              [
+                23,
+                -0.77
+              ]
+            ]
+          },
+          "Nara": {
+            "y": 0.0,
+            "z": [
+              [
+                0,
+                0.46
+              ],
+              [
+                25,
+                0.15
+              ],
+              [
+                34,
+                0.18
+              ]
+            ],
+            "lean": 0.0,
+            "bank": [
+              [
+                0,
+                -24
+              ],
+              [
+                5,
+                -24
+              ],
+              [
+                22,
+                5
+              ],
+              [
+                29,
+                0
+              ]
+            ],
+            "turn": [
+              [
+                0,
+                -72
+              ],
+              [
+                10,
+                -72
+              ],
+              [
+                30,
+                0
+              ]
+            ],
+            "nod": [
+              [
+                0,
+                -5
+              ],
+              [
+                35,
+                6
+              ]
+            ],
+            "tilt": [
+              [
+                0,
+                -7
+              ],
+              [
+                28,
+                1
+              ],
+              [
+                48,
+                6
+              ]
+            ],
+            "yaw": [
+              [
+                0,
+                0
+              ],
+              [
+                29,
+                -15
+              ]
+            ],
+            "awake": 1.0,
+            "boost": [
+              [
+                0,
+                1
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                24,
+                0
+              ]
+            ],
+            "surprise": [
+              [
+                0,
+                1
+              ],
+              [
+                26,
+                0.29
+              ],
+              [
+                40,
+                0.72
+              ],
+              [
+                66,
+                0.31
+              ]
+            ],
+            "smile": [
+              [
+                0,
+                0.96
+              ],
+              [
+                29,
+                0.09
+              ],
+              [
+                64,
+                0.26
+              ]
+            ],
+            "look": -1,
+            "energy": 2,
+            "wave": [
+              [
+                0,
+                0.15
+              ],
+              [
+                25,
+                0
+              ]
+            ],
+            "reach": 0,
+            "x": [
+              [
+                0,
+                3.42
+              ],
+              [
+                6,
+                3.02
+              ],
+              [
+                28,
+                0.77
+              ]
+            ]
+          }
+        },
+        "to": [
+          0,
+          0,
+          1.24,
+          7.95,
+          0,
+          0.24,
+          48,
+          1.65,
+          -0.18
+        ]
+      }
+    },
+    {
+      "id": "Aturan",
+      "frames": 78,
+      "cast": [
+        "Piko"
+      ],
+      "camera": "Dekat tiga perempat Piko dari arah Nara. Maju sedikit saat ia mulai merumuskan aturan.",
+      "action": "Piko mencoba menjawab sambil menunduk. Ia mencari mata Nara dan mulai mengangkat tangan dalam, lalu membiarkan kalimatnya menggantung.",
+      "check": "Tatapan ke kanan mendahului anggukan. Tangan belum menyentuh Nara.",
+      "need": {
+        "menunggu": true,
+        "together": false
+      },
+      "set": {
+        "usul": true
+      },
+      "plant": [
+        "aturan"
+      ],
+      "pay": [],
+      "stage": {
+        "cam": [
+          -0.72,
+          -0.32,
+          1.27,
+          3.5,
+          0.83,
+          0.24,
+          54,
+          1.35,
+          -0.07
+        ],
+        "focus": [
+          "Piko.eyes",
+          "Piko.gauge"
+        ],
+        "pose": {
+          "Piko": {
+            "look": [
+              [
+                8,
+                0.18
+              ],
+              [
+                28,
+                1
+              ]
+            ],
+            "nod": [
+              [
+                17,
+                10
+              ],
+              [
+                35,
+                -6
+              ],
+              [
+                60,
+                -3
+              ]
+            ],
+            "tilt": [
+              [
+                13,
+                -6
+              ],
+              [
+                41,
+                0
+              ]
+            ],
+            "yaw": [
+              [
+                18,
+                7
+              ],
+              [
+                40,
+                18
+              ]
+            ],
+            "smile": [
+              [
+                15,
+                0.04
+              ],
+              [
+                60,
+                0.58
+              ]
+            ],
+            "reach": [
+              [
+                44,
+                0
+              ],
+              [
+                70,
+                0.49
+              ]
+            ]
+          }
+        },
+        "to": [
+          -0.72,
+          -0.32,
+          1.28,
+          3.25,
+          0.85,
+          0.14,
+          54,
+          1.3,
+          -0.07
+        ]
+      }
+    },
+    {
+      "id": "Sambung",
+      "frames": 82,
+      "cast": [
+        "Nara"
+      ],
+      "camera": "Dekat Nara, arah pandang ke kiri. Kamera diam selama pertanyaan.",
+      "action": "Nara menyambung kalimat Piko. Ia melihat tangan adiknya lalu ikut mengulurkan tangan dan menatapnya lagi untuk meminta kepastian.",
+      "check": "Arah mata kembali ke Piko sebelum kata janji. Sisakan ruang bagi jawaban.",
+      "need": {
+        "usul": true,
+        "menunggu": true
+      },
+      "set": {
+        "sepakat_lisan": false,
+        "tawaran": true
+      },
+      "plant": [
+        "uluran"
+      ],
+      "pay": [
+        "aturan"
+      ],
+      "stage": {
+        "cam": [
+          0.72,
+          -0.35,
+          1.45,
+          3.69,
+          -0.86,
+          0.17,
+          54,
+          1.55,
+          -0.07
+        ],
+        "focus": [
+          "Nara.eyes",
+          "Nara.gauge"
+        ],
+        "pose": {
+          "Nara": {
+            "look": [
+              [
+                15,
+                -1
+              ],
+              [
+                33,
+                -0.52
+              ],
+              [
+                55,
+                -1
+              ]
+            ],
+            "nod": [
+              [
+                15,
+                3
+              ],
+              [
+                37,
+                14
+              ],
+              [
+                56,
+                4
+              ]
+            ],
+            "tilt": [
+              [
+                18,
+                -2
+              ],
+              [
+                59,
+                5
+              ]
+            ],
+            "yaw": [
+              [
+                18,
+                -19
+              ],
+              [
+                36,
+                -8
+              ],
+              [
+                55,
+                -16
+              ]
+            ],
+            "surprise": [
+              [
+                35,
+                0.01
+              ],
+              [
+                58,
+                0.49
+              ]
+            ],
+            "smile": [
+              [
+                29,
+                0.74
+              ],
+              [
+                58,
+                0.39
+              ]
+            ],
+            "reach": [
+              [
+                28,
+                0
+              ],
+              [
+                56,
+                0.69
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "Janji",
+      "frames": 44,
+      "cast": [
+        "Piko",
+        "Nara"
+      ],
+      "camera": "Kembali ke dua wajah dan kedua tangan di tengah. Pertahankan posisi kamera selama kontak.",
+      "action": "Piko menjawab sambil mengangguk. Kedua magnet bertemu di f26. Nara membalas anggukan dan keduanya tersenyum. Tahan hingga akhir.",
+      "check": "Satu klik tepat di f26. Kedua indikator tetap dua bar. Tangan terus tersambung tanpa kilatan atau pengisian.",
+      "need": {
+        "tawaran": true,
+        "sepakat_lisan": false,
+        "race": false,
+        "together": false
+      },
+      "set": {
+        "sepakat_lisan": true,
+        "together": true,
+        "janji": "Saat balapan, yang di depan menunggu yang di belakang.",
+        "menunggu": false,
+        "tawaran": false,
+        "usul": false
+      },
+      "plant": [],
+      "pay": [
+        "rem",
+        "uluran"
+      ],
+      "stage": {
+        "cam": [
+          0,
+          0,
+          1.24,
+          7.95,
+          0,
+          0.24,
+          48,
+          1.65,
+          -0.18
+        ],
+        "focus": [
+          "Piko.eyes",
+          "Nara.eyes",
+          "Piko.hand",
+          "Nara.hand"
+        ],
+        "pose": {
+          "Piko": {
+            "nod": [
+              [
+                12,
+                9
+              ],
+              [
+                23,
+                -6
+              ]
+            ],
+            "smile": [
+              [
+                23,
+                0.92
+              ]
+            ],
+            "reach": [
+              [
+                16,
+                0.72
+              ]
+            ]
+          },
+          "Nara": {
+            "nod": [
+              [
+                25,
+                4
+              ],
+              [
+                33,
+                11
+              ],
+              [
+                41,
+                4
+              ]
+            ],
+            "smile": [
+              [
+                34,
+                0.97
+              ]
+            ],
+            "surprise": [
+              [
+                31,
+                0.08
+              ]
+            ],
+            "tilt": [
+              [
+                32,
+                0
+              ]
+            ]
+          }
+        },
+        "touch": [
+          [
+            7,
+            0
+          ],
+          [
+            26,
+            1
+          ]
+        ],
+        "pulse": 0
+      }
+    }
+  ],
+  "cues": [
+    {
+      "id": "hujan",
+      "kind": "ambience",
+      "shot": "Rem",
+      "start": 0,
+      "end": 276,
+      "sound": "rain",
+      "description": "Hujan halus di atap peron berlanjut melewati semua potongan.",
+      "db": -19,
+      "pan": 0
+    },
+    {
+      "id": "meluncur",
+      "kind": "fx",
+      "shot": "Rem",
+      "start": 0,
+      "end": 22,
+      "sound": "whoosh",
+      "description": "Dorongan mereda saat Piko berhenti.",
+      "db": -10,
+      "pan": -0.26
+    },
+    {
+      "id": "tunggu",
+      "kind": "dialogue",
+      "shot": "Rem",
+      "start": 27,
+      "end": 69,
+      "who": "Nara",
+      "text": "Kok nungguin Kakak?",
+      "description": "Heran sekaligus geli. Jangan menegur.",
+      "db": 0,
+      "baseline": 0.85
+    },
+    {
+      "id": "balap",
+      "kind": "dialogue",
+      "shot": "Aturan",
+      "start": 3,
+      "end": 38,
+      "who": "Piko",
+      "text": "Kalau balapan...",
+      "description": "Ragu sebentar, seperti baru terpikir.",
+      "db": 0,
+      "baseline": 0.85
+    },
+    {
+      "id": "depan",
+      "kind": "dialogue",
+      "shot": "Aturan",
+      "start": 42,
+      "end": 74,
+      "who": "Piko",
+      "text": "Yang di depan...",
+      "description": "Tekankan depan. Biarkan Nara menyambung.",
+      "db": 0,
+      "baseline": 0.85
+    },
+    {
+      "id": "belakang",
+      "kind": "dialogue",
+      "shot": "Sambung",
+      "start": 3,
+      "end": 54,
+      "who": "Nara",
+      "text": "...nungguin yang di belakang.",
+      "description": "Lembut, tersenyum saat memahami alasan adiknya.",
+      "db": 0,
+      "baseline": 0.85
+    },
+    {
+      "id": "tanya",
+      "kind": "dialogue",
+      "shot": "Sambung",
+      "start": 57,
+      "end": 80,
+      "who": "Nara",
+      "text": "Janji?",
+      "description": "Nada naik tipis, ajak adik ikut berjanji.",
+      "db": 0,
+      "baseline": 0.85
+    },
+    {
+      "id": "jawab",
+      "kind": "dialogue",
+      "shot": "Janji",
+      "start": 3,
+      "end": 25,
+      "who": "Piko",
+      "text": "Janji.",
+      "description": "Mantap dan pendek. Selesai sebelum kontak.",
+      "db": 0,
+      "baseline": 0.85
+    },
+    {
+      "id": "magnet",
+      "kind": "fx",
+      "shot": "Janji",
+      "start": 26,
+      "end": 37,
+      "sound": "click",
+      "description": "Klik lembut saat kedua magnet bertemu.",
+      "db": -7,
+      "pan": 0
+    }
+  ],
+  "review": {
+    "tahap": "Rencana v1. Jendela dialog masih perkiraan. Durasi rekaman, sinkronisasi mulut, hasil kamera, campuran dan pemutaran belum diuji."
+  }
+}

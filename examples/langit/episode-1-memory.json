@@ -1,0 +1,41 @@
+{
+  "series": "Langit",
+  "episode": 1,
+  "identity": {
+    "actors": {
+      "Piko": {
+        "side": -1,
+        "shell": "FF931F",
+        "accent": "EE3D2C",
+        "led": "FFE684",
+        "crest": "leaf",
+        "scale": 0.85,
+        "pitch": 1.195,
+        "pace": 1.04
+      },
+      "Nara": {
+        "side": 1,
+        "shell": "16B6BB",
+        "accent": "FA503A",
+        "led": "7CFEFF",
+        "crest": "orb",
+        "scale": 1,
+        "pitch": 0.905,
+        "pace": 1.02
+      }
+    },
+    "voices": {
+      "Piko": "piko",
+      "Nara": "nara"
+    },
+    "set": "platform",
+    "seed": 12,
+    "floor": "384062"
+  },
+  "final": {
+    "Piko.power": 2,
+    "Nara.power": 2,
+    "together": false,
+    "race": true
+  }
+}

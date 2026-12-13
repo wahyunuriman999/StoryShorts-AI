@@ -1,4 +1,13 @@
 interface:
   display_name: "StoryShorts AI"
-  short_description: "Sutradara animasi pendek, dialog, suara, dan editing"
-  default_prompt: "Gunakan $direct-story-shorts untuk menyutradarai animasi pendek orisinal dengan cerita, adegan, suara, subtitle, dan kontrol kualitas yang saling mendukung."
+  short_description: "Produksi animasi 3D, dialog Indonesia, audio dan MP4"
+  default_prompt: "Gunakan $direct-story-shorts untuk mengubah ideku menjadi film pendek 3D dengan dua tokoh, dubbing Indonesia, subtitle dan hasil uji."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

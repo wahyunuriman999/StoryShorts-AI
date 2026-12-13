@@ -1,0 +1,81 @@
+{
+  "file": "Separuh-Jalan-3D.mp4",
+  "width": 432,
+  "height": 768,
+  "fps_avg": 24.0,
+  "seconds_video": 25.833333,
+  "review": [],
+  "black_or_freeze": [],
+  "duration_error_frames": -0.0,
+  "audio": {
+    "integrated_lufs": -16.36,
+    "true_peak_dbtp": -3.09,
+    "lra_lu": 4.2,
+    "channels": 2,
+    "sample_rate": "48000"
+  },
+  "human_review_required": [
+    "plot and knowledge",
+    "face and hands",
+    "mouth sync",
+    "speech clarity on phone",
+    "caption contrast and safe areas",
+    "rights and consent"
+  ],
+  "visual": {
+    "poses": 314,
+    "retried": [],
+    "failures": {}
+  },
+  "mix": {
+    "voice_intervals": [
+      [
+        80000,
+        195652
+      ],
+      [
+        218000,
+        306605
+      ],
+      [
+        346000,
+        426668
+      ],
+      [
+        670000,
+        735754
+      ],
+      [
+        770000,
+        857442
+      ],
+      [
+        894000,
+        978363
+      ],
+      [
+        1000000,
+        1078812
+      ],
+      [
+        1130000,
+        1179263
+      ]
+    ],
+    "duck_db": -6.38,
+    "samples": 1240000
+  },
+  "step": 2,
+  "frames": 620,
+  "sync": {
+    "lelah": "phonemes",
+    "pergi": "phonemes",
+    "sini": "phonemes",
+    "dua": "phonemes",
+    "sendiri": "phonemes",
+    "lawan": "phonemes",
+    "taruhan": "phonemes",
+    "hei": "phonemes"
+  },
+  "audio_gaps": []
+}

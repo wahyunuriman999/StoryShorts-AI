@@ -22,6 +22,24 @@ def probe(path):
     return json.loads(run(cmd).stdout)
 
 
+def timestamp_gaps(src, stream):
+    # Stream duration can hide a discontinuity near the last loudnorm buffer.
+    raw = run(["ffprobe", "-loglevel", "error", "-select_streams", str(stream["index"]),
+               "-show_packets", "-show_entries", "packet=pts,duration", "-of", "csv=p=0", src]).stdout
+    unit = float(Fraction(stream["time_base"]))
+    expected = None
+    issues = []
+    for line in raw.splitlines():
+        fields = line.split(",")
+        if len(fields)<2 or not all(v.lstrip("-").isdigit() for v in fields[:2]):
+            continue
+        pts, duration = map(int,fields[:2])
+        if expected is not None and abs(pts-expected)*unit > .002:
+            issues.append({"at_s":round(expected*unit,6),"delta_s":round((pts-expected)*unit,6)})
+        expected = pts + duration
+    return issues
+
+
 def measure(path, plan=None):
     src = str(Path(path).resolve(strict=True))
     meta = probe(src)
@@ -54,6 +72,9 @@ def measure(path, plan=None):
         if [v["width"], v["height"]] != plan["size"]:
             flags.append("Frame size mismatch")
     if a:
+        report["audio_gaps"] = timestamp_gaps(src,a)
+        if report["audio_gaps"]:
+            flags.append("Check gaps or overlaps in audio timestamps")
         log = run(base + ["-map", f"0:{a['index']}", "-vn", "-af",
                   "loudnorm=I=-16:TP=-1.5:LRA=9:print_format=json", "-f","null","-"]).stderr
         blocks = re.findall(r'\{\s*"input_i".*?\}', log, re.S)

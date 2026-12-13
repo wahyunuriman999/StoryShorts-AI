@@ -1,0 +1,462 @@
+{
+  "title": "Bayar Pakai Apa?",
+  "style": "Dua barista di kedai pagi. Komedi kecil, wajah boneka kayu.",
+  "question": "Bisa bayar kopi pakai senyum?",
+  "size": [
+    360,
+    640
+  ],
+  "fps": 24,
+  "studio": {
+    "actors": {
+      "Dito": {
+        "side": -1,
+        "shell": "FFF1C8",
+        "accent": "167367",
+        "led": "FFE684",
+        "crest": "crop",
+        "scale": 0.98,
+        "pitch": 0.86,
+        "pace": 1,
+        "kind": "doll",
+        "skin": "C88558",
+        "hair": "341C29"
+      },
+      "Nia": {
+        "side": 1,
+        "shell": "208E8B",
+        "accent": "E67836",
+        "led": "A2FFFF",
+        "crest": "bun",
+        "scale": 1,
+        "pitch": 1.06,
+        "pace": 1.01,
+        "kind": "doll",
+        "skin": "E4A272",
+        "hair": "401D29"
+      }
+    },
+    "series": "Kedai",
+    "episode": 1,
+    "seed": 12,
+    "title_frames": 0,
+    "fade": 6,
+    "rain": 0,
+    "socket": [
+      0,
+      -0.43,
+      0.93
+    ],
+    "set": "cafe"
+  },
+  "cast": {
+    "Dito": {
+      "voice": "dito",
+      "look": "Rambut pendek, celemek hijau.",
+      "direction": "Santai, pura-pura polos."
+    },
+    "Nia": {
+      "voice": "nia",
+      "look": "Rambut cepol, baju toska.",
+      "direction": "Ramah, tegas di akhir."
+    }
+  },
+  "initial": {
+    "gula": false,
+    "pujian": false
+  },
+  "shots": [
+    {
+      "id": "Kopi",
+      "cast": [
+        "Nia",
+        "Dito"
+      ],
+      "action": "Nia menoleh sambil menawarkan gula.",
+      "camera": "Dua cangkir di latar depan",
+      "check": "Pandangan tetap masuk ke arah lawan bicara.",
+      "frames": 54,
+      "stage": {
+        "cam": [
+          0,
+          0,
+          1.54,
+          7.2,
+          0,
+          0.52,
+          49,
+          1.45,
+          -0.3
+        ],
+        "focus": [
+          "Nia.eyes"
+        ],
+        "pose": {
+          "Nia": {
+            "look": -1,
+            "turn": -8,
+            "yaw": -10,
+            "tilt": [
+              [
+                22,
+                -7
+              ],
+              [
+                50,
+                1
+              ]
+            ],
+            "smile": 0.65
+          },
+          "Dito": {
+            "look": 1,
+            "turn": 8,
+            "yaw": 11,
+            "nod": [
+              [
+                18,
+                12
+              ],
+              [
+                40,
+                -1
+              ]
+            ],
+            "smile": 0.38
+          }
+        }
+      },
+      "plant": [
+        "manis"
+      ]
+    },
+    {
+      "id": "Gombal",
+      "cast": [
+        "Nia",
+        "Dito"
+      ],
+      "action": "Dito memiringkan kepala, tersenyum.",
+      "camera": "Dolly pelan menghadap Dito",
+      "check": "Pandangan tetap masuk ke arah lawan bicara.",
+      "frames": 82,
+      "stage": {
+        "cam": [
+          -0.76,
+          -0.34,
+          1.46,
+          3.68,
+          0.95,
+          0.12,
+          52,
+          1.3,
+          -0.06
+        ],
+        "focus": [
+          "Dito.eyes"
+        ],
+        "pose": {
+          "Dito": {
+            "smile": [
+              [
+                14,
+                0.92
+              ]
+            ],
+            "tilt": [
+              [
+                20,
+                7
+              ],
+              [
+                61,
+                1
+              ]
+            ],
+            "nod": [
+              [
+                41,
+                -6
+              ],
+              [
+                68,
+                0
+              ]
+            ],
+            "wave": [
+              [
+                26,
+                0.59
+              ],
+              [
+                67,
+                0
+              ]
+            ]
+          }
+        },
+        "to": [
+          -0.76,
+          -0.34,
+          1.46,
+          3.46,
+          0.95,
+          0.12,
+          52,
+          1.3,
+          -0.06
+        ]
+      },
+      "set": {
+        "pujian": true
+      },
+      "pay": [
+        "manis"
+      ],
+      "plant": [
+        "senyum"
+      ]
+    },
+    {
+      "id": "Tagih",
+      "cast": [
+        "Nia",
+        "Dito"
+      ],
+      "action": "Nia menahan tawa lalu serius.",
+      "camera": "Dolly pelan menghadap Nia",
+      "check": "Pandangan tetap masuk ke arah lawan bicara.",
+      "frames": 66,
+      "stage": {
+        "cam": [
+          0.743,
+          -0.34,
+          1.53,
+          3.95,
+          -1,
+          0.1,
+          53,
+          1.36,
+          -0.06
+        ],
+        "focus": [
+          "Nia.eyes"
+        ],
+        "pose": {
+          "Nia": {
+            "smile": [
+              [
+                11,
+                1
+              ],
+              [
+                23,
+                0.06
+              ]
+            ],
+            "surprise": [
+              [
+                11,
+                1
+              ],
+              [
+                32,
+                0
+              ]
+            ],
+            "tilt": [
+              [
+                23,
+                6
+              ]
+            ],
+            "nod": [
+              [
+                48,
+                5
+              ],
+              [
+                64,
+                0
+              ]
+            ]
+          }
+        },
+        "to": [
+          0.743,
+          -0.34,
+          1.53,
+          3.73,
+          -1,
+          0.1,
+          53,
+          1.36,
+          -0.06
+        ]
+      },
+      "need": {
+        "pujian": true
+      }
+    },
+    {
+      "id": "Senyum",
+      "cast": [
+        "Nia",
+        "Dito"
+      ],
+      "action": "Nia tersenyum, Dito menunduk.",
+      "camera": "Dua cangkir di latar depan",
+      "check": "Pandangan tetap masuk ke arah lawan bicara.",
+      "frames": 67,
+      "stage": {
+        "cam": [
+          0,
+          0,
+          1.54,
+          7.2,
+          0,
+          0.52,
+          49,
+          1.45,
+          -0.3
+        ],
+        "focus": [
+          "Nia.eyes"
+        ],
+        "pose": {
+          "Nia": {
+            "smile": [
+              [
+                24,
+                0.97
+              ]
+            ],
+            "tilt": [
+              [
+                23,
+                0
+              ]
+            ],
+            "wave": [
+              [
+                25,
+                0.83
+              ],
+              [
+                55,
+                0
+              ]
+            ]
+          },
+          "Dito": {
+            "smile": [
+              [
+                17,
+                0.72
+              ],
+              [
+                31,
+                -0.31
+              ]
+            ],
+            "nod": [
+              [
+                20,
+                0
+              ],
+              [
+                48,
+                14
+              ]
+            ],
+            "look": [
+              [
+                23,
+                0
+              ]
+            ],
+            "surprise": [
+              [
+                23,
+                0.96
+              ],
+              [
+                46,
+                0.09
+              ]
+            ]
+          }
+        }
+      },
+      "pay": [
+        "senyum"
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "vKopi",
+      "shot": "Kopi",
+      "start": 4,
+      "end": 49,
+      "kind": "dialogue",
+      "description": "Nia menoleh sambil menawarkan gula.",
+      "db": 0,
+      "who": "Nia",
+      "text": "Kopinya pakai gula?"
+    },
+    {
+      "id": "vGombal",
+      "shot": "Gombal",
+      "start": 5,
+      "end": 71,
+      "kind": "dialogue",
+      "description": "Dito memiringkan kepala, tersenyum.",
+      "db": 0,
+      "who": "Dito",
+      "text": "Senyum kamu aja udah manis."
+    },
+    {
+      "id": "vTagih",
+      "shot": "Tagih",
+      "start": 8,
+      "end": 62,
+      "kind": "dialogue",
+      "description": "Nia menahan tawa lalu serius.",
+      "db": 0,
+      "who": "Nia",
+      "text": "Bayarnya pakai uang, ya."
+    },
+    {
+      "id": "vSenyum",
+      "shot": "Senyum",
+      "start": 3,
+      "end": 47,
+      "kind": "dialogue",
+      "description": "Nia tersenyum, Dito menunduk.",
+      "db": 0,
+      "who": "Nia",
+      "text": "Jangan pakai senyum."
+    },
+    {
+      "id": "cafe",
+      "shot": "Kopi",
+      "start": 0,
+      "end": 269,
+      "kind": "music",
+      "sound": "waltz",
+      "db": -14,
+      "description": "Musik ringan."
+    },
+    {
+      "id": "bel",
+      "shot": "Senyum",
+      "start": 45,
+      "end": 67,
+      "kind": "fx",
+      "sound": "chime",
+      "db": -8,
+      "description": "Lonceng di kasir."
+    }
+  ]
+}

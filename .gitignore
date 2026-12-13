@@ -12,5 +12,10 @@ media/
 *.aac
 *.bundle
 qc*.json
+!/examples/kedai/qc.json
 .DS_Store
 Thumbs.db
+*.onnx
+*.onnx.json
+models/
+.ruff_cache/

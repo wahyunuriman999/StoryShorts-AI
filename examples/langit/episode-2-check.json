@@ -1,0 +1,38 @@
+{
+  "title": "Tungguin, Ya?",
+  "series": "Langit",
+  "episode": 2,
+  "fps": 24,
+  "frames": 276,
+  "seconds": 11.5,
+  "shots": 4,
+  "dialogues": 6,
+  "warnings": [],
+  "poses": 276,
+  "continuous_cuts": 3,
+  "prior_state_and_identity_match": true,
+  "power_unchanged": [
+    2,
+    2
+  ],
+  "click_and_contact_frame": 258,
+  "click_and_contact_seconds": 10.75,
+  "final": {
+    "Piko.power": 2,
+    "Nara.power": 2,
+    "together": true,
+    "race": false,
+    "menunggu": false,
+    "usul": false,
+    "tawaran": false,
+    "sepakat_lisan": true,
+    "janji": "Saat balapan, yang di depan menunggu yang di belakang."
+  },
+  "note": "Kamera berpindah ke ujung peron di awal episode sehingga koordinat x disesuaikan. Seluruh kanal pose lain berlanjut dari pilot.",
+  "untested": [
+    "render dan keterbacaan gambar",
+    "rekaman atau sintesis audio",
+    "sinkronisasi bibir dan suara",
+    "pemutaran gabungan"
+  ]
+}

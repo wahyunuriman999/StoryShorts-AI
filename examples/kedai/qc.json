@@ -1,0 +1,61 @@
+{
+  "file": "Bayar-Pakai-Apa-3D.mp4",
+  "width": 360,
+  "height": 640,
+  "fps_avg": 24.0,
+  "seconds_video": 11.208333,
+  "review": [],
+  "black_or_freeze": [],
+  "duration_error_frames": -0.0,
+  "audio_gaps": [],
+  "audio": {
+    "integrated_lufs": -16.02,
+    "true_peak_dbtp": -4.74,
+    "lra_lu": 2.2,
+    "channels": 2,
+    "sample_rate": "48000"
+  },
+  "human_review_required": [
+    "plot and knowledge",
+    "face and hands",
+    "mouth sync",
+    "speech clarity on phone",
+    "caption contrast and safe areas",
+    "rights and consent"
+  ],
+  "visual": {
+    "poses": 269,
+    "retried": [],
+    "failures": {}
+  },
+  "mix": {
+    "voice_intervals": [
+      [
+        8000,
+        78975
+      ],
+      [
+        118000,
+        230752
+      ],
+      [
+        288000,
+        373695
+      ],
+      [
+        410000,
+        482552
+      ]
+    ],
+    "duck_db": -6.38,
+    "samples": 538000
+  },
+  "step": 1,
+  "frames": 269,
+  "sync": {
+    "vKopi": "phonemes",
+    "vGombal": "phonemes",
+    "vTagih": "phonemes",
+    "vSenyum": "phonemes"
+  }
+}

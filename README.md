@@ -1,14 +1,51 @@
-# StoryShorts AI
+# StoryShorts AI 2.0
 
-Sutradara AI untuk cerita pendek berbahasa Indonesia. Mulai dari satu fakta yang disembunyikan tokoh, rancang bukti visual, arahkan pengisi suara, susun klip, lalu periksa hasil ekspor.
+Beri agen satu ide dalam bahasa Indonesia. Agen menyusun naskah dan mengarahkan setiap shot. Blender merender panggung 3D, Piper mengisi dialog, lalu FFmpeg mengekspor film vertikal dengan musik, efek suara dan subtitle.
 
-**[Panduan AI](skills/direct-story-shorts/SKILL.md) · [Bedah video referensi](docs/Bedah-Video.md) · [Contoh naskah](skills/direct-story-shorts/assets/foto.json) · [Format proyek](skills/direct-story-shorts/references/pipeline.md)**
+<p align="center">
+  <img src="docs/frames/peron.jpg" alt="Piko kehabisan daya saat hujan" width="30%">
+  <img src="docs/frames/kontak.jpg" alt="Dua tangan magnet bertemu di peron" width="30%">
+  <img src="docs/frames/kedai.jpg" alt="Dito dan Nia di kedai" width="30%">
+</p>
 
-## Coba sebagai pengguna
+**[Panduan agen](skills/direct-story-shorts/SKILL.md) · [Produksi 3D](skills/direct-story-shorts/references/studio.md) · [Hasil uji](docs/Uji-Produksi.md) · [Bedah referensi](docs/Bedah-Video.md)**
 
-Panggil `$direct-story-shorts` di agen yang sudah memasang skill ini. Untuk agen lain, muat folder `skills/direct-story-shorts` beserta isinya dan arahkan agen untuk mengikuti `SKILL.md`.
+## Mulai dari satu ide
 
-> Gunakan $direct-story-shorts untuk membuat komedi 3D vertikal 35 detik tentang kasir dan pembeli terakhir saat toko tutup. Tokoh punya informasi yang berbeda. Buat satu bukti yang bisa dilihat tanpa suara, dialog Indonesia natural, blocking tangan, cue bunyi, subtitle, dan akhir yang mengubah arti adegan pertama. Buat JSON, jalankan pemeriksa, dan serahkan berkas siap produksi. Jika tersedia alat video dan pengisi suara, lanjutkan sampai potongan tinjau dan laporkan apa yang sudah diuji.
+> Gunakan $direct-story-shorts. Buat animasi vertikal orisinal 15 detik tentang dua barista yang sama-sama mengaku sudah mengunci kedai. Kunci ternyata ada di meja. Tunjukkan bukti sebelum dialog terakhir, gunakan dua karakter suara Indonesia dan ekspor MP4. Laporkan pemeriksaan dan bagian yang belum teruji.
+
+Panggil skill ini di agen yang mendukungnya. Agen menulis JSON, memeriksa kesinambungan dan menjalankan produksi. Untuk agen lain, muat direktori `skills/direct-story-shorts` beserta isinya. CLI Python dapat langsung menjalankan rencana yang sudah ditulis.
+
+| Contoh | Hasil | Bukti |
+|---|---|---|
+| [Separuh Jalan](skills/direct-story-shorts/assets/separuh.json) | Robot, peron hujan, 11 shot, 25,83 detik | [Laporan ekspor](examples/langit/episode-1-qc.json) |
+| [Bayar Pakai Apa?](skills/direct-story-shorts/assets/kedai.json) | Dua barista, 4 shot, 11,21 detik | [Laporan ekspor](examples/kedai/qc.json) |
+| [Tungguin, Ya?](examples/langit/episode-2.json) | Rencana lanjutan, 4 shot, 11,5 detik | [Validasi pose dan memori](examples/langit/episode-2-check.json) |
+
+## Render dari direktori utama
+
+Siapkan Python 3.12, Blender 4.3, FFmpeg dan FFprobe di PATH. Gunakan virtual environment. Perintah berikut untuk Linux atau WSL. Di PowerShell, ganti `python3` dengan `py -3.12`. Model demo dipakai untuk uji nonkomersial. Untuk materi komersial gunakan rekaman atau model yang hak pakainya sesuai.
+
+```sh
+python3 -m pip install -r skills/direct-story-shorts/scripts/requirements.txt
+python3 skills/direct-story-shorts/scripts/demo_voice.py --out models
+python3 skills/direct-story-shorts/scripts/studio.py skills/direct-story-shorts/assets/kedai.json --model models/id_ID-news_tts-medium.onnx --out build/kedai --strict
+```
+
+Buka `build/kedai/film.mp4`, `qc.json`, `memory.json` dan `captions.srt`. Gunakan folder baru setiap kali merevisi cerita. Hasil sintesis dan durasi bisa sedikit berbeda antar-take. Jika ada baris terlalu panjang, beri lebih banyak waktu pada cue dan shot terkait.
+
+- **Suara**. Untuk WAV sendiri gunakan `--takes folder-audio` dan beri nama setiap rekaman sesuai ID cue. Rekaman lengkap bisa digunakan tanpa model. Satu model ONNX bersama membedakan nada dan tempo tiap peran. Direktori model mendukung satu model per ID suara.
+- **Kualitas**. Untuk Linux x86_64, pasang `python3 -m pip install oidn==0.2.1` lalu tambahkan `--denoise --samples 5` untuk setelan contoh. Setiap pose dirender penuh secara default. `--step 2` memberi ritme animasi dua frame per pose.
+- **Pemulihan**. `--prepare-only` menyimpan audio dan pose. Tambahkan `--resume` dengan setelan sama untuk meneruskan render yang terhenti setelah tahap ini. `--clean` membuat salinan tanpa teks bakar saat produksi di folder baru.
+- **Ruang lingkup**. Dua pemeran, dua panggung bawaan, ekspresi dan gerak yang terprogram. Geometri dan gerak baru memerlukan pengembangan panggung atau klip dari luar. Evaluasi artistik, kealamian akting, kontak dan pengucapan terakhir tetap membutuhkan penonton.
+
+Cek episode lanjutan tanpa sintesis atau render. Contoh memakai keadaan akhir yang dihasilkan episode pertama.
+
+```sh
+python3 skills/direct-story-shorts/scripts/studio.py examples/langit/episode-2.json --previous examples/langit/episode-1-memory.json --plan-only --strict --out build/cek-e02
+```
+
+## Bedah referensi dan produksi dari klip sendiri
 
 Untuk menganalisis video yang sudah ada, lampirkan videonya dan sebut keluaran yang diinginkan.
 
@@ -24,9 +61,7 @@ Untuk menganalisis video yang sudah ada, lampirkan videonya dan sebut keluaran y
 | Editing | Susun shot, dialog, efek, ambience serta musik pada waktu yang sama | Durasi, rasio, jumlah frame dan subtitle |
 | Ekspor | Tinjau hasil enkode dan putar ulang versi distribusi | LUFS, dBTP, LRA, bagian gelap, gambar nyaris diam dan daftar uji manusia |
 
-**Batas kemampuan** — Python mengompilasi arahan dan merakit media yang disediakan. Pembuatan animasi dan rekaman suara memerlukan generator, animator atau pengisi suara yang tersedia di lingkungan agen. Pemeriksa memahami kondisi yang ditulis eksplisit. Manusia atau agen multimodal tetap perlu menilai gambar, akting dan keterbacaan.
-
-## Jalankan dari direktori utama
+## Alur ringan untuk naskah dan media yang tersedia
 
 Gunakan Python 3.10 atau lebih baru. Tidak perlu paket pip. Contoh memakai perintah Windows PowerShell. Pada Linux dan macOS, ganti `py -3` dengan `python3`.
 
@@ -62,7 +97,7 @@ Untuk memeriksa video lain, cukup jalankan `py -3 skills/direct-story-shorts/scr
 py -3 -m unittest discover -s tests -v
 ```
 
-Uji integrasi membuat gambar uji dan nada sintetis sementara. Uji mencakup waktu ekspor 660 frame, keterlambatan bunyi terhadap frame sasaran, cue tumpang tindih, kondisi properti yang mustahil, dialog terlalu panjang dan hilangnya audio. Jika FFmpeg atau FFprobe tidak tersedia, bagian media dilewati.
+Pasang dependensi studio untuk menjalankan seluruh tes. Uji integrasi membuat gambar uji dan nada sintetis sementara. Uji tambahan mencakup pewarisan status, pose, waktu fonem, subtitle, musik otomatis, render ulang dan kesinambungan paket audio. Uji mencakup waktu ekspor 660 frame, keterlambatan bunyi terhadap frame sasaran, cue tumpang tindih, kondisi properti yang mustahil, dialog terlalu panjang dan hilangnya audio. Jika FFmpeg atau FFprobe tidak tersedia, bagian media dilewati.
 
 ## Panduan kreatif
 
