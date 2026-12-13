@@ -1,0 +1,13 @@
+﻿file,kind,frame_in,frame_out,start_s,duration_s,gain_db,speaker,voice,spoken,casting,performance
+audio/ruang.wav,ambience,0,450,0.0000,15.0000,-25,,,,,"Dengung mesin cuci jauh di kiri dan putaran kain teredam menyambung semua potongan. Tanpa musik, suara orang lain atau bel."
+audio/angkat.wav,fx,0,10,0.0000,0.3333,-15,,,,,Rajut bergesek ringan pada handuk putih.
+audio/v01.wav,dialogue,8,83,0.2667,2.5000,0,Dito,dito_v1,"Mbak, kaus kaki saya kok satu?","Tenor ringan, bahasa Indonesia percakapan. Sapa petugas dengan Mbak. Awalnya cemas dan sopan, lalu terlalu yakin sudah mengerti. Akhir pertanyaan pendek menanjak.","Panggil pelan, tahan sesaat setelah Mbak. Tekan satu dengan cemas, seolah masih bisa ditemukan."
+audio/v02.wav,dialogue,98,137,3.2667,1.3000,0,Lina,lina_v1,"Coba balik, Mas.","Alto hangat, bahasa Indonesia percakapan. Sapa pelanggan dengan Mas. Jeda kecil sebelum mengoreksi, tetap ramah dengan wajah serius. Tahan tawa sampai kaus kaki ditemukan.","Berikan arahan sambil berpikir. Rekam dua pilihan, satu netral dan satu dengan penekanan kecil pada balik. Pilih yang masih bisa ditafsirkan dua cara."
+audio/kibas.wav,fx,170,182,5.6667,0.4000,-10,,,,,Kibasan kecil saat manset dilepas dan menggantung terbalik.
+audio/v03.wav,dialogue,184,209,6.1333,0.8333,0,Dito,dito_v1,Gini?,"Tenor ringan, bahasa Indonesia percakapan. Sapa petugas dengan Mbak. Awalnya cemas dan sopan, lalu terlalu yakin sudah mengerti. Akhir pertanyaan pendek menanjak.",Naikkan nada di akhir. Minta persetujuan dengan sungguh-sungguh.
+audio/v04.wav,dialogue,218,252,7.2667,1.1333,0,Lina,lina_v1,Masnya yang balik.,"Alto hangat, bahasa Indonesia percakapan. Sapa pelanggan dengan Mas. Jeda kecil sebelum mengoreksi, tetap ramah dengan wajah serius. Tahan tawa sampai kaus kaki ditemukan.","Awali dengan bibir tertutup. Beri tekanan pada Masnya, lalu turunkan nada. Tetap sopan."
+audio/putar.wav,fx,259,273,8.6333,0.4667,-15,,,,,Geser sol singkat pada ubin saat berputar. Sisakan dengung saja menjelang bukti.
+audio/lepas.wav,fx,325,340,10.8333,0.5000,-8,,,,,"Desir rajut terlepas dari kerah. Ulangi warna bunyi kibasan, sedikit lebih dekat."
+audio/kembali.wav,fx,355,377,11.8333,0.7333,-16,,,,,Sol berputar kembali disertai kain sweter berdesir.
+audio/tepukA.wav,fx,414,422,13.8000,0.2667,-9,,,,,"Tepuk pertama di belakang kerah dengan telapak kiri, empuk dan kering."
+audio/tepukB.wav,fx,428,438,14.2667,0.3333,-7,,,,,Tepuk kedua sedikit lebih keras. Sisakan dengung mesin sampai potongan akhir.

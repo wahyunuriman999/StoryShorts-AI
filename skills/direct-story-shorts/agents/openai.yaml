@@ -1,0 +1,4 @@
+interface:
+  display_name: "StoryShorts AI"
+  short_description: "Sutradara animasi pendek, dialog, suara, dan editing"
+  default_prompt: "Gunakan $direct-story-shorts untuk menyutradarai animasi pendek orisinal dengan cerita, adegan, suara, subtitle, dan kontrol kualitas yang saling mendukung."

@@ -1,0 +1,295 @@
+{
+  "fps": 30,
+  "frames": 450,
+  "offsets": {
+    "S01": 0,
+    "S02": 90,
+    "S03": 150,
+    "S04": 210,
+    "S05": 255,
+    "S06": 351
+  },
+  "states": [
+    {
+      "shot": "S01",
+      "in": {
+        "jumlah_kaus_kaki": 2,
+        "A": "kiri Dito memegang manset",
+        "B": "tersangkut di kerah belakang kiri Dito",
+        "arah_dito": "menghadap Lina",
+        "dito_percaya": "satu hilang",
+        "lina_tahu": "belum melihat petunjuk",
+        "penonton_tahu": "belum melihat cucian",
+        "pasangan_berdampingan": false
+      },
+      "out": {
+        "jumlah_kaus_kaki": 2,
+        "A": "kiri Dito memegang manset",
+        "B": "tersangkut di kerah belakang kiri Dito",
+        "arah_dito": "menghadap Lina",
+        "dito_percaya": "satu hilang",
+        "lina_tahu": "curiga ada rajut kuning di bahu",
+        "penonton_tahu": "Dito kehilangan satu dan ada kilasan kuning",
+        "pasangan_berdampingan": false
+      }
+    },
+    {
+      "shot": "S02",
+      "in": {
+        "jumlah_kaus_kaki": 2,
+        "A": "kiri Dito memegang manset",
+        "B": "tersangkut di kerah belakang kiri Dito",
+        "arah_dito": "menghadap Lina",
+        "dito_percaya": "satu hilang",
+        "lina_tahu": "curiga ada rajut kuning di bahu",
+        "penonton_tahu": "Dito kehilangan satu dan ada kilasan kuning",
+        "pasangan_berdampingan": false
+      },
+      "out": {
+        "jumlah_kaus_kaki": 2,
+        "A": "kiri Dito memegang manset",
+        "B": "tersangkut di kerah belakang kiri Dito",
+        "arah_dito": "menghadap Lina",
+        "dito_percaya": "Lina ingin kaus kakinya dibalik",
+        "lina_tahu": "curiga ada rajut kuning di bahu",
+        "penonton_tahu": "ada dua arti balik",
+        "pasangan_berdampingan": false
+      }
+    },
+    {
+      "shot": "S03",
+      "in": {
+        "jumlah_kaus_kaki": 2,
+        "A": "kiri Dito memegang manset",
+        "B": "tersangkut di kerah belakang kiri Dito",
+        "arah_dito": "menghadap Lina",
+        "dito_percaya": "Lina ingin kaus kakinya dibalik",
+        "lina_tahu": "curiga ada rajut kuning di bahu",
+        "penonton_tahu": "ada dua arti balik",
+        "pasangan_berdampingan": false
+      },
+      "out": {
+        "jumlah_kaus_kaki": 2,
+        "A": "kanan Dito memegang ujung jari kaki",
+        "B": "tersangkut di kerah belakang kiri Dito",
+        "arah_dito": "menghadap Lina",
+        "dito_percaya": "Lina ingin kaus kakinya dibalik",
+        "lina_tahu": "Dito salah mengerti",
+        "penonton_tahu": "Dito membalik kaus kaki",
+        "pasangan_berdampingan": false
+      }
+    },
+    {
+      "shot": "S04",
+      "in": {
+        "jumlah_kaus_kaki": 2,
+        "A": "kanan Dito memegang ujung jari kaki",
+        "B": "tersangkut di kerah belakang kiri Dito",
+        "arah_dito": "menghadap Lina",
+        "dito_percaya": "Lina ingin kaus kakinya dibalik",
+        "lina_tahu": "Dito salah mengerti",
+        "penonton_tahu": "Dito membalik kaus kaki",
+        "pasangan_berdampingan": false
+      },
+      "out": {
+        "jumlah_kaus_kaki": 2,
+        "A": "kanan Dito memegang ujung jari kaki",
+        "B": "tersangkut di kerah belakang kiri Dito",
+        "arah_dito": "menghadap Lina",
+        "dito_percaya": "dirinya harus berbalik",
+        "lina_tahu": "menunggu melihat punggung",
+        "penonton_tahu": "Lina ingin Dito berbalik",
+        "pasangan_berdampingan": false
+      }
+    },
+    {
+      "shot": "S05",
+      "in": {
+        "jumlah_kaus_kaki": 2,
+        "A": "kanan Dito memegang ujung jari kaki",
+        "B": "tersangkut di kerah belakang kiri Dito",
+        "arah_dito": "menghadap Lina",
+        "dito_percaya": "dirinya harus berbalik",
+        "lina_tahu": "menunggu melihat punggung",
+        "penonton_tahu": "Lina ingin Dito berbalik",
+        "pasangan_berdampingan": false
+      },
+      "out": {
+        "jumlah_kaus_kaki": 2,
+        "A": "kanan Dito memegang ujung jari kaki",
+        "B": "kanan Lina memegang manset",
+        "arah_dito": "menghadap mesin dan menoleh ke Lina",
+        "dito_percaya": "Lina menemukan pasangannya di kerah",
+        "lina_tahu": "pasangan tersangkut di kerah",
+        "penonton_tahu": "pasangan tersangkut di kerah",
+        "pasangan_berdampingan": false
+      }
+    },
+    {
+      "shot": "S06",
+      "in": {
+        "jumlah_kaus_kaki": 2,
+        "A": "kanan Dito memegang ujung jari kaki",
+        "B": "kanan Lina memegang manset",
+        "arah_dito": "menghadap mesin dan menoleh ke Lina",
+        "dito_percaya": "Lina menemukan pasangannya di kerah",
+        "lina_tahu": "pasangan tersangkut di kerah",
+        "penonton_tahu": "pasangan tersangkut di kerah",
+        "pasangan_berdampingan": false
+      },
+      "out": {
+        "jumlah_kaus_kaki": 2,
+        "A": "kanan Dito memegang ujung jari kaki",
+        "B": "kanan Lina memegang manset",
+        "arah_dito": "menghadap Lina",
+        "dito_percaya": "Lina menemukan pasangannya di kerah",
+        "lina_tahu": "pasangan tersangkut di kerah",
+        "penonton_tahu": "pasangan lengkap dan Dito memeriksa lagi",
+        "pasangan_berdampingan": true
+      }
+    }
+  ],
+  "cues": [
+    {
+      "id": "ruang",
+      "shot": "S01",
+      "start": 0,
+      "end": 450,
+      "kind": "ambience",
+      "description": "Dengung mesin cuci jauh di kiri dan putaran kain teredam menyambung semua potongan. Tanpa musik, suara orang lain atau bel.",
+      "db": -25,
+      "first": 0,
+      "stop": 450
+    },
+    {
+      "id": "angkat",
+      "shot": "S01",
+      "start": 0,
+      "end": 10,
+      "kind": "fx",
+      "description": "Rajut bergesek ringan pada handuk putih.",
+      "db": -15,
+      "first": 0,
+      "stop": 10
+    },
+    {
+      "id": "v01",
+      "shot": "S01",
+      "start": 8,
+      "end": 83,
+      "kind": "dialogue",
+      "who": "Dito",
+      "text": "Mbak, kaus kaki saya kok satu?",
+      "description": "Panggil pelan, tahan sesaat setelah Mbak. Tekan satu dengan cemas, seolah masih bisa ditemukan.",
+      "db": 0,
+      "first": 8,
+      "stop": 83
+    },
+    {
+      "id": "v02",
+      "shot": "S02",
+      "start": 8,
+      "end": 47,
+      "kind": "dialogue",
+      "who": "Lina",
+      "text": "Coba balik, Mas.",
+      "description": "Berikan arahan sambil berpikir. Rekam dua pilihan, satu netral dan satu dengan penekanan kecil pada balik. Pilih yang masih bisa ditafsirkan dua cara.",
+      "db": 0,
+      "first": 98,
+      "stop": 137
+    },
+    {
+      "id": "kibas",
+      "shot": "S03",
+      "start": 20,
+      "end": 32,
+      "kind": "fx",
+      "description": "Kibasan kecil saat manset dilepas dan menggantung terbalik.",
+      "db": -10,
+      "first": 170,
+      "stop": 182
+    },
+    {
+      "id": "v03",
+      "shot": "S03",
+      "start": 34,
+      "end": 59,
+      "kind": "dialogue",
+      "who": "Dito",
+      "text": "Gini?",
+      "description": "Naikkan nada di akhir. Minta persetujuan dengan sungguh-sungguh.",
+      "db": 0,
+      "first": 184,
+      "stop": 209
+    },
+    {
+      "id": "v04",
+      "shot": "S04",
+      "start": 8,
+      "end": 42,
+      "kind": "dialogue",
+      "who": "Lina",
+      "text": "Masnya yang balik.",
+      "description": "Awali dengan bibir tertutup. Beri tekanan pada Masnya, lalu turunkan nada. Tetap sopan.",
+      "db": 0,
+      "first": 218,
+      "stop": 252
+    },
+    {
+      "id": "putar",
+      "shot": "S05",
+      "start": 4,
+      "end": 18,
+      "kind": "fx",
+      "description": "Geser sol singkat pada ubin saat berputar. Sisakan dengung saja menjelang bukti.",
+      "db": -15,
+      "first": 259,
+      "stop": 273
+    },
+    {
+      "id": "lepas",
+      "shot": "S05",
+      "start": 70,
+      "end": 85,
+      "kind": "fx",
+      "description": "Desir rajut terlepas dari kerah. Ulangi warna bunyi kibasan, sedikit lebih dekat.",
+      "db": -8,
+      "first": 325,
+      "stop": 340
+    },
+    {
+      "id": "kembali",
+      "shot": "S06",
+      "start": 4,
+      "end": 26,
+      "kind": "fx",
+      "description": "Sol berputar kembali disertai kain sweter berdesir.",
+      "db": -16,
+      "first": 355,
+      "stop": 377
+    },
+    {
+      "id": "tepukA",
+      "shot": "S06",
+      "start": 63,
+      "end": 71,
+      "kind": "fx",
+      "description": "Tepuk pertama di belakang kerah dengan telapak kiri, empuk dan kering.",
+      "db": -9,
+      "first": 414,
+      "stop": 422
+    },
+    {
+      "id": "tepukB",
+      "shot": "S06",
+      "start": 77,
+      "end": 87,
+      "kind": "fx",
+      "description": "Tepuk kedua sedikit lebih keras. Sisakan dengung mesin sampai potongan akhir.",
+      "db": -7,
+      "first": 428,
+      "stop": 438
+    }
+  ],
+  "warnings": []
+}

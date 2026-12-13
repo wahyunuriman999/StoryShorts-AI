@@ -1,0 +1,335 @@
+{
+  "title": "Tiga Orang di Bingkai",
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "style": "Animasi 3D stop-motion digital, boneka kain dengan tangan berjari empat dan jahitan kasar. Cahaya jendela pagi dari kiri, pantulan hijau pucat, kayu hangat. Tanpa tulisan, subtitle, logo, atau musik di klip mentah.",
+  "question": "Mengapa Ayah selalu hilang dari foto keluarga, dan bisakah Nara mengubahnya?",
+  "cast": {
+    "Nara": {
+      "look": "Perempuan 21 tahun, rambut bob cokelat, baju kurung hijau lumut dan gelang benang kuning di kanan.",
+      "voice": "v_nara",
+      "direction": "Mezzo jernih, Indonesia sehari-hari. Narasi dekat dan datar, dialog lebih terbuka, ujung kalimat naik saat menantang."
+    },
+    "Ayah": {
+      "look": "Pria 52 tahun, kumis tipis, kacamata bulat, baju koko nila, jam perak di kiri.",
+      "voice": "v_ayah",
+      "direction": "Bariton ringan, konsonan akhir lembut. Sibuk lalu bingung tulus, hindari karikatur suara tua."
+    },
+    "Ibu": {
+      "look": "Perempuan 50 tahun, kerudung gading, bros daun, duduk di sisi kiri sofa.",
+      "voice": null,
+      "direction": "Tanpa dialog. Ikuti Nara dengan mata."
+    }
+  },
+  "initial": {
+    "ayah": "belum terlihat",
+    "remote": "di album",
+    "nara_tahu": true,
+    "ayah_tahu": false,
+    "orang_di_sofa": 2,
+    "foto_baru": false
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "frames": 105,
+      "cast": [
+        "Nara",
+        "Ibu"
+      ],
+      "camera": "Top shot makro tetap, album di meja samping sofa. Bidang fokus pada tiga cetakan.",
+      "action": "0–55f telunjuk kanan Nara menyusuri tiga foto Lebaran, tiap foto hanya Ibu dan Nara di sofa. 56–104f Nara mengangkat remote hitam bertombol kuning dari sudut album.",
+      "check": "Tiga foto masing-masing dua orang, hanya satu remote. Komposit foto lama dari pose yang dikunci.",
+      "need": {
+        "remote": "di album"
+      },
+      "set": {
+        "remote": "Nara kanan"
+      },
+      "plant": [
+        "absen",
+        "tombol"
+      ],
+      "pay": []
+    },
+    {
+      "id": "S02",
+      "frames": 105,
+      "cast": [
+        "Nara",
+        "Ibu",
+        "Ayah"
+      ],
+      "camera": "Wide dari samping tripod, jendela kiri. Tripod di depan kanan, sofa di belakang. Satu tempat kosong di tengah.",
+      "action": "Ayah merunduk di balik kamera tripod. Ibu dan Nara di sofa. Ayah angkat dua jari kiri bergantian. Nara menyembunyikan remote di kepalan kanan.",
+      "check": "Wajah Ayah dan sofa terlihat bersamaan. Lensa mengarah ke sofa, tas kamera di lantai. Tiga orang di ruang yang sama.",
+      "need": {
+        "orang_di_sofa": 2,
+        "remote": "Nara kanan"
+      },
+      "set": {
+        "ayah": "di kamera"
+      },
+      "plant": [],
+      "pay": [
+        "absen"
+      ]
+    },
+    {
+      "id": "S03",
+      "frames": 75,
+      "cast": [
+        "Nara",
+        "Ibu"
+      ],
+      "camera": "Medium dari dekat lensa tripod. Ibu kiri dan Nara kanan, ruang di tengah.",
+      "action": "Nara angkat telapak kiri menahan hitungan. Lalu tepuk bantal kosong sekali pada f48. Ibu melirik bantal.",
+      "check": "Remote tetap dalam tangan kanan. Ayah di luar frame. Bantal tertekan lalu kembali.",
+      "need": {
+        "ayah": "di kamera",
+        "nara_tahu": true
+      },
+      "set": {},
+      "plant": [
+        "tempat"
+      ],
+      "pay": []
+    },
+    {
+      "id": "S04",
+      "frames": 120,
+      "cast": [
+        "Ayah",
+        "Nara",
+        "Ibu"
+      ],
+      "camera": "Kembali ke wide samping, sumbu sama dengan S02. Fokus berpindah dari tripod ke sofa.",
+      "action": "Ayah menoleh ke kamera lalu ke bantal. Dia lewat belakang tripod menuju sofa. Ibu bergeser sedikit. Ayah duduk di tengah pada f104.",
+      "check": "Tripod tetap menapak. Tangannya lepas dari kamera sebelum berjalan. Duduk tepat di tempat kosong.",
+      "need": {
+        "ayah_tahu": false,
+        "ayah": "di kamera",
+        "orang_di_sofa": 2
+      },
+      "set": {
+        "ayah": "di sofa",
+        "orang_di_sofa": 3
+      },
+      "plant": [],
+      "pay": [
+        "tempat"
+      ]
+    },
+    {
+      "id": "S05",
+      "frames": 75,
+      "cast": [
+        "Nara",
+        "Ayah"
+      ],
+      "camera": "Insert dari depan sofa. Tangan kanan Nara di atas lututnya, lengan nila di kiri gambar.",
+      "action": "Nara membuka kepalan. Ayah mengikuti gerak ibu jarinya dengan pandangan. Tombol kuning menghadap atas, ibu jari turun di frame terakhir.",
+      "check": "Tombol belum tertekan. Penonton sudah mengenali remote sebelum mendengar klik.",
+      "need": {
+        "remote": "Nara kanan",
+        "ayah": "di sofa"
+      },
+      "set": {
+        "ayah_tahu": true
+      },
+      "plant": [],
+      "pay": [
+        "tombol"
+      ]
+    },
+    {
+      "id": "S06",
+      "frames": 90,
+      "cast": [
+        "Ibu",
+        "Ayah",
+        "Nara"
+      ],
+      "camera": "POV kamera tripod, komposisi simetris identik dengan foto lama.",
+      "action": "Nara menekan tombol di pangkuan pada f0. Ketiganya menoleh ke lensa. Ayah mula-mula kaku lalu tertawa bersama yang lain. Rana pada f53, tahan senyum hingga akhir.",
+      "check": "Simpan frame 53 sebagai foto baru. Ibu kiri, Ayah tengah, Nara kanan. Suara rana terdengar dari dekat kamera.",
+      "need": {
+        "ayah_tahu": true,
+        "orang_di_sofa": 3
+      },
+      "set": {
+        "foto_baru": true
+      },
+      "plant": [
+        "hasil"
+      ],
+      "pay": []
+    },
+    {
+      "id": "S07",
+      "frames": 90,
+      "cast": [
+        "Ibu",
+        "Ayah",
+        "Nara"
+      ],
+      "camera": "Match cut dari foto ke top shot album seperti S01, beberapa waktu kemudian.",
+      "action": "Waktu berlalu. Remote sudah disimpan. Frame 53 dari S06 sudah tercetak. Tangan kanan Nara menyelipkan cetakan ke slot kosong di bawah tiga foto lama. Keluar dari bidang, tahan 40 frame.",
+      "check": "Tiga cetakan lama tetap ada, foto keempat menampilkan tiga orang persis dari S06. Tak ada kalimat penjelas.",
+      "need": {
+        "foto_baru": true,
+        "orang_di_sofa": 3
+      },
+      "set": {
+        "remote": "di luar frame"
+      },
+      "plant": [],
+      "pay": [
+        "hasil"
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "room",
+      "shot": "S01",
+      "start": 0,
+      "end": 660,
+      "kind": "ambience",
+      "description": "Udara ruang tamu, kipas lembut di kiri, halaman jauh. Jaga dasar suara di semua cut.",
+      "db": -24
+    },
+    {
+      "id": "paper",
+      "shot": "S01",
+      "start": 9,
+      "end": 38,
+      "kind": "fx",
+      "description": "Gesek jari di plastik album.",
+      "db": -12
+    },
+    {
+      "id": "v01",
+      "shot": "S01",
+      "start": 14,
+      "end": 91,
+      "kind": "vo",
+      "description": "Hangat, jeda mikro sebelum kata hilang. Ucapkan seakan sedang membolak-balik kenangan.",
+      "db": 0,
+      "who": "Nara",
+      "text": "Setiap Lebaran, Ayah hilang."
+    },
+    {
+      "id": "v02",
+      "shot": "S02",
+      "start": 33,
+      "end": 93,
+      "kind": "dialogue",
+      "description": "Santai sambil memberi aba-aba, putus sebelum tiga.",
+      "db": 0,
+      "who": "Ayah",
+      "text": "Satu… dua…"
+    },
+    {
+      "id": "v03",
+      "shot": "S03",
+      "start": 3,
+      "end": 34,
+      "kind": "dialogue",
+      "description": "Cepat menahan hitungan. Jangan berteriak.",
+      "db": 0,
+      "who": "Nara",
+      "text": "Tunggu, Yah."
+    },
+    {
+      "id": "tap",
+      "shot": "S03",
+      "start": 48,
+      "end": 64,
+      "kind": "fx",
+      "description": "Tepuk bantal, bunyi lembut pendek.",
+      "db": -8
+    },
+    {
+      "id": "v04",
+      "shot": "S04",
+      "start": 9,
+      "end": 74,
+      "kind": "dialogue",
+      "description": "Bingung sambil bangkit. Tekankan siapa.",
+      "db": 0,
+      "who": "Ayah",
+      "text": "Terus, siapa yang motret?"
+    },
+    {
+      "id": "sit",
+      "shot": "S04",
+      "start": 104,
+      "end": 120,
+      "kind": "fx",
+      "description": "Desit sofa rotan menahan berat.",
+      "db": -13
+    },
+    {
+      "id": "v05",
+      "shot": "S05",
+      "start": 17,
+      "end": 53,
+      "kind": "dialogue",
+      "description": "Di luar frame. Senyum tipis, jawab pendek.",
+      "db": 0,
+      "who": "Nara",
+      "text": "Aku."
+    },
+    {
+      "id": "click",
+      "shot": "S06",
+      "start": 0,
+      "end": 10,
+      "kind": "fx",
+      "description": "Klik plastik remote kecil.",
+      "db": -8
+    },
+    {
+      "id": "v06",
+      "shot": "S06",
+      "start": 13,
+      "end": 44,
+      "kind": "dialogue",
+      "description": "Ceria, lanjutkan hitungan yang terpotong.",
+      "db": 0,
+      "who": "Nara",
+      "text": "Tiga!"
+    },
+    {
+      "id": "shutter",
+      "shot": "S06",
+      "start": 53,
+      "end": 72,
+      "kind": "fx",
+      "description": "Rana mekanis pendek dan tegas.",
+      "db": -6
+    },
+    {
+      "id": "theme",
+      "shot": "S06",
+      "start": 73,
+      "end": 180,
+      "kind": "music",
+      "description": "Tiga petikan gitar nilon orisinal dengan ekor terakhir memudar, masuk sesudah rana.",
+      "db": -15
+    },
+    {
+      "id": "paper2",
+      "shot": "S07",
+      "start": 14,
+      "end": 48,
+      "kind": "fx",
+      "description": "Cetakan bergeser di bawah plastik, mirip bunyi pembuka.",
+      "db": -11
+    }
+  ]
+}

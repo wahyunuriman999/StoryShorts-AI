@@ -1,0 +1,141 @@
+{
+  "title": "Coba Balik, Mas",
+  "version": "v1",
+  "fps": 30,
+  "size": [1080, 1920],
+  "style": "Komedi animasi 3D vertikal. Bentuk membulat, tekstur rajut teraba, ekspresi kecil. Laundry swalayan, dua mesin bundar di utara, jendela kiri, sinar sore lembut dari kiri. Kamera di selatan. Lina di kiri, Dito di kanan, berdiri berdekatan di sisi yang sama dari meja lipat. Hanya dua orang. Tanpa tulisan, logo, musik atau subtitel di gambar mentah.",
+  "question": "Ke mana perginya kaus kaki sebelah, dan apa yang sebenarnya diminta Lina untuk dibalik?",
+  "story": {
+    "intent": "Dito sudah selesai melipat cucian dan hendak pulang. Ia ingin membawa pulang sepasang kaus kaki utuh. Lina ingin memeriksa sepotong rajut yang mengintip di bahunya sebelum ikut membongkar keranjang.",
+    "stakes": "Dito bisa pulang dengan kaus kaki ganjil atau membuang waktu mencari di mesin yang sudah kosong.",
+    "cause": "Saat mengangkat cucian hangat dari pengering, Dito menyampirkan tumpukan ke bahu. Satu kaus kaki tertinggal di punggung karena mansetnya tersangkut di balik kerah. Peristiwa ini terjadi sebelum film dan tidak perlu kilas balik.",
+    "misunderstanding": "Lina meminta Dito memutar badan. Dito mengira Lina ingin melihat sisi lain kaus kaki di tangannya. Keduanya berbicara jujur.",
+    "last_image": "Dua kaus kaki identik menggantung berdampingan. Dito meraba punggung sendiri untuk berjaga-jaga kalau masih ada cucian lain.",
+    "order": "S01 keluhan dan petunjuk kecil, S02 instruksi ambigu, S03 jawaban yang keliru, S04 koreksi singkat, S05 bukti, S06 reaksi.",
+    "staging": "Dito awalnya menghadap ke kiri dengan dada sedikit terbuka ke kamera. Lina menghadap kanan. Jarak antarbahu sekitar 35 cm. Meja berada di latar depan setinggi pinggang, keranjang berisi handuk putih di kanan. Bagian tengah bingkai tersedia untuk kaus kaki. Jaga 20 persen bagian bawah bebas dari petunjuk."
+  },
+  "cast": {
+    "Dito": {
+      "look": "Pelanggan pria 26 tahun, rambut hitam ikal pendek, sweter biru tua berkerah longgar, jam oranye di tangan kiri. Sedikit lebih tinggi dari Lina.",
+      "voice": "dito_v1",
+      "direction": "Tenor ringan, bahasa Indonesia percakapan. Sapa petugas dengan Mbak. Awalnya cemas dan sopan, lalu terlalu yakin sudah mengerti. Akhir pertanyaan pendek menanjak."
+    },
+    "Lina": {
+      "look": "Petugas perempuan 30 tahun, poni belah kiri, sanggul rendah, kemeja krem dan celemek hijau mint berkantong tunggal. Peniti bundar putih di tali kiri.",
+      "voice": "lina_v1",
+      "direction": "Alto hangat, bahasa Indonesia percakapan. Sapa pelanggan dengan Mas. Jeda kecil sebelum mengoreksi, tetap ramah dengan wajah serius. Tahan tawa sampai kaus kaki ditemukan."
+    }
+  },
+  "props": {
+    "pair": "Tepat dua kaus kaki dewasa warna kuning telur. Dua garis ungu mengelilingi tiap manset, tumit ungu, ujung jari kuning. Tinggi masing-masing 24 cm. Gunakan model yang sama untuk A dan B.",
+    "A": "Kaus kaki yang dibawa Dito. Mula-mula di tangan kiri pada manset, kemudian di tangan kanan pada ujung jari kaki.",
+    "B": "Pasangannya. Bagian atas manset terjepit di balik kerah belakang kiri Dito. Badan kaus kaki menjuntai di luar sweter. Baru tampil utuh saat punggung menghadap kamera."
+  },
+  "initial": {
+    "jumlah_kaus_kaki": 2,
+    "A": "kiri Dito memegang manset",
+    "B": "tersangkut di kerah belakang kiri Dito",
+    "arah_dito": "menghadap Lina",
+    "dito_percaya": "satu hilang",
+    "lina_tahu": "belum melihat petunjuk",
+    "penonton_tahu": "belum melihat cucian",
+    "pasangan_berdampingan": false
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "frames": 90,
+      "cast": ["Lina", "Dito"],
+      "camera": "Medium berdua, setinggi dada, tetap. Pintu bundar pengering di belakang kiri. Tempatkan tangan Dito di tengah, garis bahu dan wajah keduanya masuk.",
+      "action": "f0–9 Dito mengangkat satu kaus kaki dari atas keranjang dengan tangan kiri, memegang mansetnya. f8–55 Ia mulai mengadu sambil merentangkan tangan kanan yang kosong. Lina melihat kaus kaki di tangannya. f56–74 Sambil melanjutkan kalimatnya, Dito membungkuk sedikit ke arah Lina, secuil rajut kuning bergaris ungu muncul di atas bahu kirinya. f75–89 Mata Lina bergeser ke bahu, alisnya terangkat. Dito menuntaskan kalimat di f82 lalu menunggu.",
+      "check": "Kaus kaki di tangan terlihat sejak frame pertama. Di bahu hanya tampak ujung manset selebar dua jari. Wajah Dito tidak bisa melihat punggungnya. Jaga kebulatan bibir di kata kaus dan penutupan awal Mbak.",
+      "need": {"jumlah_kaus_kaki": 2, "A": "kiri Dito memegang manset", "B": "tersangkut di kerah belakang kiri Dito", "arah_dito": "menghadap Lina"},
+      "set": {"lina_tahu": "curiga ada rajut kuning di bahu", "penonton_tahu": "Dito kehilangan satu dan ada kilasan kuning"},
+      "plant": ["motif_kembar", "kilas_bahu", "telapak_kosong"],
+      "pay": []
+    },
+    {
+      "id": "S02",
+      "frames": 60,
+      "cast": ["Lina", "Dito"],
+      "camera": "Medium dekat pada Lina dari sisi selatan. Tepi pipi Dito dan tangan kiri berjam oranye masuk kanan gambar. Manset di tengah bawah. Jangan buka sudut ke punggung.",
+      "action": "f0–7 Lina mempersempit mata ke bahu. f8–46 Ia berkata sambil membuat lingkaran kecil dengan telunjuk kanan di dekat kaus kaki. f47–59 Telunjuk berhenti. Dito mengikuti ujung jari itu sampai ke kaus kaki dan mendekatkan tangan kanannya.",
+      "check": "Gerak telunjuk cukup dekat dengan kain untuk menjelaskan kekeliruan Dito. Lina tidak menunjuk punggung secara eksplisit. Tangan belum menukar pegangan.",
+      "need": {"lina_tahu": "curiga ada rajut kuning di bahu", "A": "kiri Dito memegang manset"},
+      "set": {"dito_percaya": "Lina ingin kaus kakinya dibalik", "penonton_tahu": "ada dua arti balik"},
+      "plant": ["isyarat_putar"],
+      "pay": []
+    },
+    {
+      "id": "S03",
+      "frames": 60,
+      "cast": ["Dito"],
+      "camera": "Medium dekat Dito, wajah di sepertiga atas. Kamera tetap dari selatan, kaus kaki dan dua tangan utuh. Sisakan tempat ke kiri searah pandang Dito.",
+      "action": "f0–6 Tangan kanan menjepit ujung jari kaus kaki. f7–19 Kedua tangan bertukar ketinggian. f20–25 Tangan kiri melepas manset yang jatuh ke bawah. f26–33 Manset mengayun sekali. f34–59 Dito mendongak ke Lina dan bertanya penuh harap, masih memegang ujung jari di atas dengan tangan kanan.",
+      "check": "Kain berputar 180 derajat, tidak berubah bentuk menjadi kaus kaki baru. Jam tetap di kiri. Dito belum memutar tubuh. Garis ungu kini di bawah dan dua detik ini hanya memperlihatkan satu kaus kaki utuh.",
+      "need": {"dito_percaya": "Lina ingin kaus kakinya dibalik", "A": "kiri Dito memegang manset", "arah_dito": "menghadap Lina"},
+      "set": {"A": "kanan Dito memegang ujung jari kaki", "lina_tahu": "Dito salah mengerti", "penonton_tahu": "Dito membalik kaus kaki"},
+      "plant": [],
+      "pay": ["isyarat_putar"]
+    },
+    {
+      "id": "S04",
+      "frames": 45,
+      "cast": ["Lina", "Dito"],
+      "camera": "Kembali ke posisi S02. Fokus mata Lina. Manset terbalik di bawah tengah, profil Dito di tepi kanan.",
+      "action": "f0–7 Lina terpaku melihat manset di bawah. f8–41 Ia menatap mata Dito, membuka telapak kanan ke arah dada Dito sambil mengoreksi. f42–44 Dito menarik dagu sedikit dan mulai mengalihkan berat badan ke kaki kanan.",
+      "check": "Biarkan delapan frame hening sebelum koreksi. Dito tetap menggenggam ujung kaus kaki A di kanan. Tahan punggung di luar pandangan sampai cut.",
+      "need": {"lina_tahu": "Dito salah mengerti", "A": "kanan Dito memegang ujung jari kaki"},
+      "set": {"dito_percaya": "dirinya harus berbalik", "lina_tahu": "menunggu melihat punggung", "penonton_tahu": "Lina ingin Dito berbalik"},
+      "plant": [],
+      "pay": []
+    },
+    {
+      "id": "S05",
+      "frames": 96,
+      "cast": ["Lina", "Dito"],
+      "camera": "Medium berdua dari posisi S01, sedikit lebih rapat agar punggung Dito memenuhi tengah saat berputar. Kamera diam. Mata Lina tetap terlihat di kiri.",
+      "action": "f0–29 Dito melangkah kecil memutar badan ke kanannya sampai menghadap deretan mesin. Tangan kanan dan kaus kaki A bergerak bersama ke sisi kanan. f30–44 Kaus kaki B terlihat utuh menempel di belakang sweter, tumit ungu dan dua garisnya jelas. Tahan setengah detik. f45–55 Lina mengulurkan tangan kanan. f56–70 Ia menjepit manset B, mengangkat tepi kain dari kerah dan melepasnya pada f70. f71–95 B menjuntai dari tangan Lina. Dito menengok ke kiri melewati bahunya dan melihat temuan Lina.",
+      "check": "Uji shot ini dahulu saat produksi. Kaki menapak bergantian. Jangan munculkan B dari dalam tubuh. Bayangan kain terpisah saat lepas. Sebelum f45 tangan Lina tidak menutupi motif. Saat kontak, A tetap di kanan Dito, B pindah ke kanan Lina. Tanpa dialog atau teks.",
+      "need": {"dito_percaya": "dirinya harus berbalik", "B": "tersangkut di kerah belakang kiri Dito", "A": "kanan Dito memegang ujung jari kaki", "jumlah_kaus_kaki": 2},
+      "set": {"arah_dito": "menghadap mesin dan menoleh ke Lina", "B": "kanan Lina memegang manset", "lina_tahu": "pasangan tersangkut di kerah", "penonton_tahu": "pasangan tersangkut di kerah", "dito_percaya": "Lina menemukan pasangannya di kerah"},
+      "plant": [],
+      "pay": ["kilas_bahu"]
+    },
+    {
+      "id": "S06",
+      "frames": 99,
+      "cast": ["Lina", "Dito"],
+      "camera": "Medium berdua seperti S01. Wajah dalam satu bidang. Tahan komposisi jelas pada dua kaus kaki di tengah, di bawah mata mereka.",
+      "action": "f0–27 Dito berputar kembali ke kiri menghadap Lina sambil membawa A ke tengah. Lina menahan B di dekat A. f28–43 Kaus kaki yang sama tampak berdampingan, satu terbalik. Dito membandingkannya, lalu tersenyum malu. f44–62 Ia mengangkat tangan kiri yang tadi kosong ke belakang lehernya. f63 dan f77 Dua tepukan cepat mencari cucian lain. f78–98 Lina menahan senyum, Dito terus memeriksa kerah dengan wajah curiga. Potong langsung saat telapak masih di tengkuk.",
+      "check": "Kaus kaki A tetap tergantung terbalik dari tangan kanan Dito dan B tegak dari tangan kanan Lina. Jam oranye ikut tangan kiri ke tengkuk. Punggung kosong. Jaga kedua motif terbaca, tidak ada kaus kaki ketiga dan tak ada kalimat penjelas.",
+      "need": {"arah_dito": "menghadap mesin dan menoleh ke Lina", "A": "kanan Dito memegang ujung jari kaki", "B": "kanan Lina memegang manset", "dito_percaya": "Lina menemukan pasangannya di kerah", "jumlah_kaus_kaki": 2},
+      "set": {"arah_dito": "menghadap Lina", "pasangan_berdampingan": true, "penonton_tahu": "pasangan lengkap dan Dito memeriksa lagi"},
+      "plant": [],
+      "pay": ["motif_kembar", "telapak_kosong"]
+    }
+  ],
+  "cues": [
+    {"id":"ruang","shot":"S01","start":0,"end":450,"kind":"ambience","description":"Dengung mesin cuci jauh di kiri dan putaran kain teredam menyambung semua potongan. Tanpa musik, suara orang lain atau bel.","db":-25},
+    {"id":"angkat","shot":"S01","start":0,"end":10,"kind":"fx","description":"Rajut bergesek ringan pada handuk putih.","db":-15},
+    {"id":"v01","shot":"S01","start":8,"end":83,"kind":"dialogue","who":"Dito","text":"Mbak, kaus kaki saya kok satu?","description":"Panggil pelan, tahan sesaat setelah Mbak. Tekan satu dengan cemas, seolah masih bisa ditemukan.","db":0},
+    {"id":"v02","shot":"S02","start":8,"end":47,"kind":"dialogue","who":"Lina","text":"Coba balik, Mas.","description":"Berikan arahan sambil berpikir. Rekam dua pilihan, satu netral dan satu dengan penekanan kecil pada balik. Pilih yang masih bisa ditafsirkan dua cara.","db":0},
+    {"id":"kibas","shot":"S03","start":20,"end":32,"kind":"fx","description":"Kibasan kecil saat manset dilepas dan menggantung terbalik.","db":-10},
+    {"id":"v03","shot":"S03","start":34,"end":59,"kind":"dialogue","who":"Dito","text":"Gini?","description":"Naikkan nada di akhir. Minta persetujuan dengan sungguh-sungguh.","db":0},
+    {"id":"v04","shot":"S04","start":8,"end":42,"kind":"dialogue","who":"Lina","text":"Masnya yang balik.","description":"Awali dengan bibir tertutup. Beri tekanan pada Masnya, lalu turunkan nada. Tetap sopan.","db":0},
+    {"id":"putar","shot":"S05","start":4,"end":18,"kind":"fx","description":"Geser sol singkat pada ubin saat berputar. Sisakan dengung saja menjelang bukti.","db":-15},
+    {"id":"lepas","shot":"S05","start":70,"end":85,"kind":"fx","description":"Desir rajut terlepas dari kerah. Ulangi warna bunyi kibasan, sedikit lebih dekat.","db":-8},
+    {"id":"kembali","shot":"S06","start":4,"end":26,"kind":"fx","description":"Sol berputar kembali disertai kain sweter berdesir.","db":-16},
+    {"id":"tepukA","shot":"S06","start":63,"end":71,"kind":"fx","description":"Tepuk pertama di belakang kerah dengan telapak kiri, empuk dan kering.","db":-9},
+    {"id":"tepukB","shot":"S06","start":77,"end":87,"kind":"fx","description":"Tepuk kedua sedikit lebih keras. Sisakan dengung mesin sampai potongan akhir.","db":-7}
+  ],
+  "review": {
+    "version": "v1, perencanaan saja",
+    "tests": [
+      "Uji S05 f29, f30, f44, f56, f70 dan f95 terhadap akhir S04 serta awal S06. Pada lebar 360 piksel, dua garis ungu harus terbaca tanpa memperbesar.",
+      "Ambil suara asli berizin sebelum mengunci mulut. Uji sinkron bibir pada Mbak, balik dan Masnya dengan toleransi awal dua frame. Cocokkan kedua tepukan hingga satu frame.",
+      "Tempatkan subtitel putih bertepi gelap di bawah properti dan di atas antarmuka ponsel. Hapus semua teks sebelum Dito berputar.",
+      "Belum diuji dengan rekaman, gambar tanpa suara, suara tanpa gambar atau pemutaran gabungan. Belum ada penilaian penonton, pengukuran volume atau pemeriksaan ekspor."
+    ]
+  }
+}
