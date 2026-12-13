@@ -1,6 +1,36 @@
-# StoryShorts AI 2.0
+# StoryShorts AI 3.0 beta
 
-Beri agen satu ide dalam bahasa Indonesia. Agen menyusun naskah dan mengarahkan setiap shot. Blender merender panggung 3D, Piper mengisi dialog, lalu FFmpeg mengekspor film vertikal dengan musik, efek suara dan subtitle.
+Buat animasi vertikal dari ide berbahasa Indonesia. Agen menyusun cerita, menentukan kamera, gerak, dialog dan jeda, lalu merender MP4 yang bisa diperiksa per adegan.
+
+<p align="center">
+  <img src="docs/frames/serah.jpg" alt="Laras menyerahkan lentera kepada Bimo" width="30%">
+  <img src="docs/frames/ayah.jpg" alt="Ayah mengamati dermaga dari kapal" width="30%">
+  <img src="docs/frames/kapal.jpg" alt="Balasan kode dari kapal" width="30%">
+</p>
+
+**[Tiga Kedipan](docs/Tiga-Kedipan.md) · [Panduan agen](skills/direct-story-shorts/SKILL.md) · [Naskah lengkap](skills/direct-story-shorts/assets/pulang.json) · [Hasil ukur](examples/kedipan/report.json) · [Pola cahaya](examples/kedipan/pulses.json)**
+
+## Episode empat menit
+
+Dalam *Tiga Kedipan*, dua saudara membawa lentera ke dermaga untuk menjemput ayah mereka. Identitas keluarga dibuktikan lewat pola cahaya yang harus terlihat dari dua arah. Episode ini memuat 70 shot, 56 ucapan, tiga tokoh dan lima lokasi pada 1080 × 1920, 24 fps. Tokoh 3D bersendi bergerak di atas latar ilustrasi. Model suara demo yang sama diolah untuk ketiga peran.
+
+> Gunakan $direct-story-shorts. Arahkan episode empat menit tentang dua saudara yang ingin dikenali Ayah dari kapal. Tunjukkan kerusakan, perbaikan dan perpindahan lentera dengan jelas tanpa dialog. Periksa pola cahaya pada hasil MP4 dan bandingkan akting serta suara dengan video acuan.
+
+Jalankan dari direktori utama di Linux atau WSL. Siapkan Python 3.12 dalam lingkungan virtual, g++ dengan C++17, FFmpeg 7 dengan libass dan libx264, FFprobe dan fon DejaVu Sans serta Serif. Model demo untuk evaluasi nonkomersial. Unduhan model memerlukan jaringan.
+
+```sh
+python3 -m pip install -r skills/direct-story-shorts/scripts/requirements.txt
+python3 skills/direct-story-shorts/scripts/lantern.py skills/direct-story-shorts/assets/pulang.json --out build/kedip --check
+python3 skills/direct-story-shorts/scripts/demo_voice.py --out models
+python3 skills/direct-story-shorts/scripts/lantern.py skills/direct-story-shorts/assets/pulang.json --out build/kedip --model models/id_ID-news_tts-medium.onnx --direct-voice --jobs 3
+python3 skills/direct-story-shorts/scripts/signals.py build/kedip/film.mp4 --out build/kedip/pulses.json
+```
+
+Buka `build/kedip/film.mp4` dan bandingkan dengan `report.json`, `continuity.json` serta `pulses.json`. Pemeriksaan cahaya menggunakan posisi kamera dan waktu contoh ini. Jika cerita berubah, sesuaikan pengukurannya. [Panduan episode](skills/direct-story-shorts/references/lantern.md) menjelaskan cara memakai rekaman sendiri, menyiapkan audio sebelum render dan menyunting naskah. Tokoh, lokasi dan gerakan baru perlu dibuat di renderer atau disediakan melalui klip terpisah. Untuk monetisasi, siapkan suara dengan izin yang sesuai.
+
+## Film pendek dua tokoh dengan Blender
+
+Pilih jalur ini untuk membuat adegan di kedai atau peron. Blender merender panggung, Piper mengisi dialog, lalu FFmpeg mengekspor film vertikal dengan musik, efek suara dan subtitle.
 
 <p align="center">
   <img src="docs/frames/peron.jpg" alt="Piko kehabisan daya saat hujan" width="30%">
@@ -10,7 +40,7 @@ Beri agen satu ide dalam bahasa Indonesia. Agen menyusun naskah dan mengarahkan 
 
 **[Panduan agen](skills/direct-story-shorts/SKILL.md) · [Produksi 3D](skills/direct-story-shorts/references/studio.md) · [Hasil uji](docs/Uji-Produksi.md) · [Bedah referensi](docs/Bedah-Video.md)**
 
-## Mulai dari satu ide
+### Mulai dari satu ide
 
 > Gunakan $direct-story-shorts. Buat animasi vertikal orisinal 15 detik tentang dua barista yang sama-sama mengaku sudah mengunci kedai. Kunci ternyata ada di meja. Tunjukkan bukti sebelum dialog terakhir, gunakan dua karakter suara Indonesia dan ekspor MP4. Laporkan pemeriksaan dan bagian yang belum teruji.
 
@@ -22,7 +52,7 @@ Panggil skill ini di agen yang mendukungnya. Agen menulis JSON, memeriksa kesina
 | [Bayar Pakai Apa?](skills/direct-story-shorts/assets/kedai.json) | Dua barista, 4 shot, 11,21 detik | [Laporan ekspor](examples/kedai/qc.json) |
 | [Tungguin, Ya?](examples/langit/episode-2.json) | Rencana lanjutan, 4 shot, 11,5 detik | [Validasi pose dan memori](examples/langit/episode-2-check.json) |
 
-## Render dari direktori utama
+### Render dua tokoh dari direktori utama
 
 Siapkan Python 3.12, Blender 4.3, FFmpeg dan FFprobe di PATH. Gunakan virtual environment. Perintah berikut untuk Linux atau WSL. Di PowerShell, ganti `python3` dengan `py -3.12`. Model demo dipakai untuk uji nonkomersial. Untuk materi komersial gunakan rekaman atau model yang hak pakainya sesuai.
 
@@ -97,7 +127,7 @@ Untuk memeriksa video lain, cukup jalankan `py -3 skills/direct-story-shorts/scr
 py -3 -m unittest discover -s tests -v
 ```
 
-Pasang dependensi studio untuk menjalankan seluruh tes. Uji integrasi membuat gambar uji dan nada sintetis sementara. Uji tambahan mencakup pewarisan status, pose, waktu fonem, subtitle, musik otomatis, render ulang dan kesinambungan paket audio. Uji mencakup waktu ekspor 660 frame, keterlambatan bunyi terhadap frame sasaran, cue tumpang tindih, kondisi properti yang mustahil, dialog terlalu panjang dan hilangnya audio. Jika FFmpeg atau FFprobe tidak tersedia, bagian media dilewati.
+Untuk menjalankan seluruh tes di Linux atau WSL, gunakan perintah yang sama dengan `python3` sebagai pengganti `py -3` dan pasang dependensi studio, g++ serta FFmpeg. Pengujian episode mencakup gerak duduk dan berdiri, pergantian pemegang lentera, ekspor percobaan dan deteksi kedipan yang keliru. Uji integrasi membuat gambar uji dan nada sintetis sementara. Uji tambahan mencakup pewarisan status, pose, waktu fonem, subtitle, musik otomatis, render ulang dan kesinambungan paket audio. Uji mencakup waktu ekspor 660 frame, keterlambatan bunyi terhadap frame sasaran, cue tumpang tindih, kondisi properti yang mustahil, dialog terlalu panjang dan hilangnya audio. Jika FFmpeg atau FFprobe tidak tersedia, bagian media dilewati.
 
 ## Panduan kreatif
 

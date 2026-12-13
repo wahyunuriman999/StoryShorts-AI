@@ -6,3 +6,5 @@ piper-tts==1.9.1
 onnxruntime==1.32.0
 onnx==1.23.2
 # Optional --denoise on Linux x86_64: python3 -m pip install oidn==0.2.1
+# Prosody processing for lantern.py --direct-voice
+praat-parselmouth==0.4.6

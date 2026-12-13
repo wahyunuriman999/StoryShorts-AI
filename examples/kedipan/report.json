@@ -1,0 +1,41 @@
+{
+  "file": "Tiga-Kedipan.mp4",
+  "width": 1080,
+  "height": 1920,
+  "fps_avg": 24.0,
+  "seconds_video": 240.0,
+  "review": [],
+  "black_or_freeze": [],
+  "duration_error_frames": 0.0,
+  "audio_gaps": [],
+  "audio": {
+    "integrated_lufs": -15.97,
+    "true_peak_dbtp": -3.79,
+    "lra_lu": 10.8,
+    "channels": 2,
+    "sample_rate": "48000"
+  },
+  "human_review_required": [
+    "plot and knowledge",
+    "face and hands",
+    "mouth sync",
+    "speech clarity on phone",
+    "caption contrast and safe areas",
+    "rights and consent"
+  ],
+  "phoneme_cues": 56,
+  "audio_cues": 56,
+  "cuts_min_frames": 57,
+  "cuts_max_frames": 120,
+  "sets": [
+    "bengkel",
+    "dermaga",
+    "gang",
+    "kapal",
+    "pasar"
+  ],
+  "shots": 70,
+  "dialogues": 56,
+  "frames_planned": 5760,
+  "sha256": "147aef7afa4765d39aa2ec26d0f12499ef5e9b5824fb14d961d8356613250ce9"
+}

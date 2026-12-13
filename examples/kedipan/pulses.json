@@ -1,0 +1,78 @@
+{
+  "s001": {
+    "action": "signal",
+    "start_frame": 0,
+    "lit_frames_exclusive": [
+      [
+        11,
+        20
+      ],
+      [
+        28,
+        37
+      ],
+      [
+        48,
+        120
+      ]
+    ],
+    "passes": true
+  },
+  "s053": {
+    "action": "signal",
+    "start_frame": 4140,
+    "lit_frames_exclusive": [
+      [
+        11,
+        20
+      ],
+      [
+        28,
+        37
+      ],
+      [
+        48,
+        120
+      ]
+    ],
+    "passes": true
+  },
+  "s057": {
+    "action": "distant",
+    "start_frame": 4499,
+    "lit_frames_exclusive": [
+      [
+        11,
+        20
+      ],
+      [
+        28,
+        37
+      ],
+      [
+        48,
+        88
+      ]
+    ],
+    "passes": true
+  },
+  "s060": {
+    "action": "reply",
+    "start_frame": 4771,
+    "lit_frames_exclusive": [
+      [
+        11,
+        20
+      ],
+      [
+        28,
+        37
+      ],
+      [
+        48,
+        88
+      ]
+    ],
+    "passes": true
+  }
+}

@@ -1,6 +1,6 @@
 ---
 name: direct-story-shorts
-description: Direct, improve, storyboard, assemble and review original short narrative videos, Indonesian vertical 3D animations, Reels, Shorts, TikToks, mini dramas and comedy. Use for bedah video referensi, bikin animasi pendek, prompt per shot, alur dan logika cerita, continuity, akting, dubbing, lip sync, subtitle, sound design, editing, render or QC. Produce original MP4s with local Blender, Indonesian Piper speech, phoneme animation, scoring and episode memory from a brief or an uploaded reference.
+description: Direct, improve, storyboard, assemble and review original short narrative videos, Indonesian vertical 3D animations, Reels, Shorts, TikToks, mini dramas and comedy. Use for bedah video referensi, bikin animasi pendek, prompt per shot, alur dan logika cerita, continuity, akting, dubbing, lip sync, subtitle, sound design, editing, render or QC. Produce original MP4s with a three-character C++ lantern stage or Blender, Indonesian Piper speech, phoneme animation, scoring and episode memory from a brief or an uploaded reference.
 ---
 
 # StoryShorts AI
@@ -18,7 +18,9 @@ Gunakan batas dalam brief. Bila terbuka, pilih penonton ponsel, 9∶16, 1080 × 
 
 ## Produksi MP4 dari satu ide
 
-Bila diminta membuat film, baca [Produksi 3D](references/studio.md) dan jalankan `scripts/studio.py` untuk adegan yang sesuai. Agen menulis rencana JSON dari ide pengguna. Kerjakan sampai ekspor dan tinjauan jika memungkinkan. Pilih [boneka di kedai](assets/kedai.json) atau [robot di peron](assets/separuh.json) sebagai titik awal. Susun kembali dialog, kamera, gerak, petunjuk dan durasi sesuai cerita baru. Gunakan panggung Blender untuk dua tokoh, model suara lokal atau rekaman berizin, gerak mulut, efek, musik, subtitle, pengukuran serta memori antar-episode. Jika brief membutuhkan tokoh, lokasi atau aksi lain, perluas panggung atau gunakan klip terpisah dengan alur di bawah. Hindari menjanjikan hasil setara studio berdasarkan tes teknis.
+Untuk episode keluarga berdurasi beberapa menit, periksa [panggung dermaga](references/lantern.md) dan [Tiga Kedipan](assets/pulang.json) lebih dahulu. Jalankan `scripts/lantern.py` untuk tiga tokoh, lima lokasi senja, gerak bersendi, musik, efek dan dialog Indonesia pada 24 fps. Uji kepemilikan benda, posisi duduk dan pemulihan cahaya sebelum merekam suara. Ukur sinyal dari MP4 dengan `scripts/signals.py` hanya untuk contoh terkalibrasi. Jika contoh pengguna menjadi target minimum, samakan rentang durasi dan bandingkan akting, kejelasan plot tanpa suara, kontak tangan, tempo, intonasi dan campuran audio dengan bukti waktu. Nyatakan keterbatasan yang masih terlihat atau terdengar.
+
+Untuk adegan dua pemeran di Blender, baca [Produksi 3D](references/studio.md) dan jalankan `scripts/studio.py` untuk adegan yang sesuai. Agen menulis rencana JSON dari ide pengguna. Kerjakan sampai ekspor dan tinjauan jika memungkinkan. Pilih [boneka di kedai](assets/kedai.json) atau [robot di peron](assets/separuh.json) sebagai titik awal. Susun kembali dialog, kamera, gerak, petunjuk dan durasi sesuai cerita baru. Gunakan panggung Blender untuk dua tokoh, model suara lokal atau rekaman berizin, gerak mulut, efek, musik, subtitle, pengukuran serta memori antar-episode. Jika brief membutuhkan tokoh, lokasi atau aksi lain, perluas panggung atau gunakan klip terpisah dengan alur di bawah. Hindari menjanjikan hasil setara studio berdasarkan tes teknis.
 
 ## Susun dan uji
 

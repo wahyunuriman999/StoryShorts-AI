@@ -1,7 +1,7 @@
 interface:
   display_name: "StoryShorts AI"
-  short_description: "Produksi animasi 3D, dialog Indonesia, audio dan MP4"
-  default_prompt: "Gunakan $direct-story-shorts untuk mengubah ideku menjadi film pendek 3D dengan dua tokoh, dubbing Indonesia, subtitle dan hasil uji."
+  short_description: "Animasi vertikal, tiga peran, dialog Indonesia dan MP4"
+  default_prompt: "Gunakan $direct-story-shorts untuk mengubah ideku menjadi film pendek vertikal dengan hingga tiga tokoh, dialog Indonesia dan subtitle. Uji MP4 dan bandingkan dengan referensi jika tersedia."
   icon_small: "./assets/icon.svg"
   icon_large: "./assets/icon.svg"
 policy:
