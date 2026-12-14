@@ -123,6 +123,16 @@ def ticket(info, seq, reverse):
     )
 
 
+def comparable_duration(candidate, reference):
+    """Include the exact 90% and 110% boundaries despite floating point rounding."""
+    return (
+        math.isfinite(candidate)
+        and math.isfinite(reference)
+        and reference > 0
+        and (abs(candidate - reference) <= 0.1 * reference + 1e-9)
+    )
+
+
 def prepare(ref, candidate, out, count, scope, prototype):
     require(3 <= count <= 31 and count % 2 == 1, "Use 3 to 31 voters, odd count")
     require(
@@ -143,7 +153,7 @@ def prepare(ref, candidate, out, count, scope, prototype):
     issues = list(b["review"])
     if prototype:
         issues.append("Declared prototype or synthetic stand-in")
-    if abs(b["seconds_video"] / a["seconds_video"] - 1) > 0.1:
+    if not comparable_duration(b["seconds_video"], a["seconds_video"]):
         issues.append("Running times differ by over 10%. Compare equivalent edits")
     if abs(b["width"] / b["height"] - a["width"] / a["height"]) > 0.025:
         issues.append("Aspect ratios differ")

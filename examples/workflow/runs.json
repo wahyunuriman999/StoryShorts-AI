@@ -1,0 +1,104 @@
+[
+  {
+    "title": "Jatah Bapak",
+    "version": "4.1",
+    "goal": "delivery",
+    "scope": "film",
+    "stage": "PLAN",
+    "status": "REWORK",
+    "passed": [
+      "BRIEF"
+    ],
+    "engine": "bakery",
+    "seconds": 16.8,
+    "shots": 11,
+    "warnings": [],
+    "actions": [
+      "Durasi rencana 16.80 s dan acuan 248.63 s. Samakan cakupan dalam 10 persen atau gunakan preview untuk eksperimen"
+    ],
+    "reference_seconds": 248.633008
+  },
+  {
+    "title": "Jatah Bapak",
+    "version": "4.1",
+    "goal": "preview",
+    "scope": "film",
+    "stage": "REVIEW",
+    "status": "WAITING",
+    "passed": [
+      "BRIEF",
+      "PLAN",
+      "PILOT",
+      "RENDER",
+      "QC"
+    ],
+    "engine": "bakery",
+    "seconds": 16.8,
+    "shots": 11,
+    "warnings": [
+      "Durasi pratinjau tidak sebanding dengan acuan"
+    ],
+    "actions": [
+      "Tinjau MP4 dan lengkapi review.json",
+      "reviewer",
+      "rights",
+      "playback.silent",
+      "playback.audio_mono",
+      "playback.combined_1x",
+      "axes.visual",
+      "axes.performance",
+      "axes.story",
+      "axes.timing",
+      "axes.voices",
+      "axes.sound",
+      "axes.reading",
+      "axes.payoff"
+    ],
+    "candidate_sha256": "779f804ebaef104d1530ef88547f8eabf079ce561affc69fbe0707612c39c561",
+    "source": "prototype",
+    "reference_seconds": 248.633008
+  },
+  {
+    "title": "Tiga Kedipan",
+    "version": "4.1",
+    "goal": "delivery",
+    "scope": "film",
+    "stage": "QC",
+    "status": "REWORK",
+    "passed": [
+      "BRIEF",
+      "PLAN",
+      "PILOT",
+      "RENDER"
+    ],
+    "engine": "lantern",
+    "seconds": 240.0,
+    "shots": 70,
+    "warnings": [],
+    "actions": [
+      "Suara atau gambar sementara. Ganti take dan ekspor versi produksi"
+    ],
+    "candidate_sha256": "daad654e8cbcfd241d365ea2c344bfe1afdb8f63d7fd42020a60557ba5588b81",
+    "source": "prototype",
+    "reference_seconds": 248.633008
+  },
+  {
+    "title": "Dua Ongkos",
+    "version": "4.1",
+    "goal": "plan",
+    "scope": "film",
+    "stage": "PLAN",
+    "status": "PLAN_READY",
+    "passed": [
+      "BRIEF",
+      "PLAN"
+    ],
+    "engine": "assemble",
+    "seconds": 15.0,
+    "shots": 6,
+    "warnings": [],
+    "actions": [
+      "Rencana terstruktur. Video dan akting belum dinilai"
+    ]
+  }
+]

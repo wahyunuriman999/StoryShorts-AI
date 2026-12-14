@@ -1,0 +1,130 @@
+{
+  "title": "Dua Ongkos",
+  "version": "v1.1",
+  "fps": 30,
+  "size": [1080, 1920],
+  "style": "Animasi 3D vertikal 9∶16, drama keseharian Indonesia. Kabin angkot hijau pandan yang berhenti di tepi pasar selepas hujan. Jok vinil biru tua, cahaya siang sejuk dari pintu kiri, pantulan hangat dari tenda pasar. Tiga tokoh saja. Tanpa logo, teks, musik atau dialog di klip mentah.",
+  "question": "Kenapa Pak Darto menolak uang Bu Ningsih?",
+  "story": {
+    "intent": "Bu Ningsih ingin melunasi ongkos sebelum turun di pasar. Raka yang turun duluan diam-diam mentraktirnya. Pak Darto tak mau menarik ongkos dua kali.",
+    "stakes": "Ibu bisa membayar dua kali dan kehilangan kesempatan berterima kasih sebelum Raka pergi.",
+    "cause": "Raka menyerahkan dua lembar sambil melirik Ibu. Pak Darto melihat isyaratnya. Ibu sibuk membuka dompet.",
+    "misunderstanding": "Hanya Ibu yang masih mengira ia berutang satu ongkos. Penonton melihat transaksi, tetapi baru tahu ongkos siapa yang ikut dibayar saat sopir menolak uang Ibu.",
+    "last_image": "Tangan kanan yang tadi menyodorkan uang kini terbuka melambai. Di ambang pintu, Raka membalas dengan tangan di dada.",
+    "staging": "Kamera dari belakang kabin menghadap serong ke depan. Ibu di kiri dekat pintu samping yang terbuka, Pak Darto di kanan kursi depan. Lorong tengah menyisakan pandangan ke luar di kiri tengah. Jarak tangan Ibu ke bahu sopir satu lengan. Raka turun ke pelataran pasar dan berhenti di luar pintu untuk membuka payung. Angkot tetap diam. Sisakan seperlima bawah bebas dari tangan dan wajah.",
+    "transaksi": [
+      "Awal. Raka memegang dua lembar, Ibu satu di dompet, sopir nol. Keduanya masing-masing berutang satu ongkos.",
+      "S01. Raka menyerahkan dua lembar kepada sopir, masing-masing untuk satu penumpang. Keduanya lunas. Dua lembar masuk baki sopir.",
+      "S02–S05. Ibu menawarkan satu lembar dari dompet. Sopir menolak. Baki tetap dua dan tak ada kembalian.",
+      "S06. Ibu menyimpan kembali satu lembar. Baki dua, dompet satu, Raka nol. Jumlah seluruhnya tetap tiga."
+    ]
+  },
+  "cast": {
+    "Ningsih": {
+      "look": "Ibu usia 55 tahun, kerudung terakota berpeniti daun di kiri, baju krem, dompet kain biru bertali di pergelangan kiri.",
+      "voice": "ningsih_v1",
+      "direction": "Alto lembut, tutur Indonesia sehari-hari. Sopan kepada sopir. Awal pendek dan praktis, nada naik sedikit ketika bingung. Pada sapaan terakhir, arahkan suara ke luar kabin sambil tersenyum."
+    },
+    "Darto": {
+      "look": "Sopir lelaki 48 tahun, rambut cepak beruban, kemeja kotak hijau tua berlengan pendek. Tangan kanan di kemudi selama angkot berhenti.",
+      "voice": "darto_v1",
+      "direction": "Bariton rendah, santai dan akrab. Awali dengan lembut agar Ibu tak merasa ditegur. Tunjukkan orangnya seolah membantu Ibu mengejar teman."
+    },
+    "Raka": {
+      "look": "Penumpang pria 25 tahun, jaket kuning dengan satu tambalan awan putih di dada kanan. Payung lipat biru tua menggantung di pergelangan kiri.",
+      "voice": null,
+      "direction": "Tanpa dialog. Usahakan tak menarik perhatian Ibu. Beri sopir isyarat pendek dengan lirikan, lalu tanggapi panggilan Ibu dengan anggukan kecil."
+    }
+  },
+  "props": {
+    "AB": "Dua lembar ongkos warna cokelat muda, ujung lurus. Raka memegangnya bergeser selebar ibu jari hingga dua tepi terbaca. Satu lembar setara satu perjalanan. Hindari detail angka.",
+    "C": "Satu lembar senilai sama dengan sudut kanan terlipat. Hanya berpindah antara dompet biru dan tangan kanan Ibu.",
+    "baki": "Baki dangkal di sisi kiri kursi sopir. Awalnya kosong. Dua lembar Raka tetap bertumpuk renggang di sana sesudah transaksi.",
+    "payung": "Payung biru tua bertali kiri. Tetap terlipat sampai akhir, meski tali pengikatnya dibuka."
+  },
+  "initial": {
+    "jumlah_lembar": 3, "ongkos_terutang": 2, "AB": "kanan Raka", "C": "dompet Ibu", "baki": 0,
+    "Raka": "di ambang dalam", "raka_tahu": "hendak membayar dua ongkos", "ibu_tahu": "masih harus membayar", "sopir_tahu": "menunggu pembayaran", "penonton_tahu": "belum melihat pembayaran"
+  },
+  "shots": [
+    {
+      "id": "S01", "frames": 90, "cast": ["Ningsih","Raka","Darto"],
+      "camera": "Medium dekat dari belakang kabin. Dua tepi lembar uang di tengah, jaket kuning dan tambalan awan di kiri tengah dan sopir di kanan. Ibu menunduk di kiri depan. Alihkan fokus dari uang ke tatapan Raka.",
+      "action": "f0–15 Raka mengipas dua lembar di tangan kanan. f16–32 Ia melirik Ibu yang sibuk membuka dompet, lalu mencari mata sopir. f33–44 Darto mengikuti lirikan itu dan mengangguk. f45–55 Ibu jari kiri Darto menjepit kedua lembar. f56–62 Raka melepas. f63–78 Darto menaruh keduanya di baki. f79–89 Raka berputar menuju pintu, payung masih di kiri.",
+      "check": "Jaga dua tepi terpisah saat uang bergerak. Jari Darto menahan keduanya sebelum Raka melepas. Ibu sama sekali belum mendongak. Hanya ada dua penumpang.",
+      "need": {"AB":"kanan Raka","C":"dompet Ibu","baki":0,"ongkos_terutang":2},
+      "set": {"AB":"baki sopir","baki":2,"ongkos_terutang":0,"raka_tahu":"keduanya lunas","sopir_tahu":"Raka membayar untuk berdua","penonton_tahu":"Raka memberi dua lembar sambil melirik Ibu"},
+      "plant": ["dua_lembar","jaket_awan"], "pay": []
+    },
+    {
+      "id": "S02", "frames": 60, "cast": ["Ningsih","Raka","Darto"],
+      "camera": "Medium pada Ibu dari sisi yang sama. Lengan kanan Ibu sejajar baki, langkah Raka terlihat melalui celah di belakang bahunya.",
+      "action": "f0–17 Kaki Raka menapak pelataran. Ibu mengeluarkan lembar bersudut terlipat dengan tangan kanan. f18–47 Ia mendongak dan menyodorkannya sambil menyapa sopir. Raka berhenti di luar untuk mengurai tali payung yang tersangkut pada kancing lengan. f48–59 Darto menoleh ke uang. Tahan celah sejengkal di antara tangan mereka.",
+      "check": "Bibir Ibu menutup pada Pak. Raka telah turun sebelum Darto menjawab. Dompet tetap terbuka di kiri. Lembar Ibu belum menyentuh baki.",
+      "need": {"AB":"baki sopir","C":"dompet Ibu","Raka":"di ambang dalam","ibu_tahu":"masih harus membayar"},
+      "set": {"Raka":"di luar membuka tali payung","C":"kanan Ibu","penonton_tahu":"Ibu mencoba membayar"},
+      "plant": ["tangan_ibu"], "pay": []
+    },
+    {
+      "id": "S03", "frames": 60, "cast": ["Ningsih","Darto"],
+      "camera": "Medium dekat sopir di kanan. Dari kiri masuk tangan Ibu. Di bawah telapak kiri sopir, dua tepi uang masih terlihat di baki.",
+      "action": "f0–10 Darto mengangkat telapak kiri menghadap Ibu. f11–51 Ia menggeleng kecil sambil menjawab, lalu mengarahkan telapak ke dua lembar di baki. f52–59 Jemari Ibu mengendur sedikit tanpa melepas uangnya.",
+      "check": "Pertahankan ruang antara uang Ibu dan tangan sopir. Jangan menunjuk keluar dulu. Kata dibayar terdengar sebelum jemari Ibu mengendur.",
+      "need": {"sopir_tahu":"Raka membayar untuk berdua","baki":2,"C":"kanan Ibu","ongkos_terutang":0},
+      "set": {"ibu_tahu":"sudah lunas tapi belum tahu siapa yang membayar","penonton_tahu":"dua lembar mencakup ongkos Ibu"},
+      "plant": [], "pay": ["dua_lembar"]
+    },
+    {
+      "id": "S04", "frames": 45, "cast": ["Ningsih"],
+      "camera": "Dekat wajah Ibu di kiri, ruang pandang ke kanan. Sudut lembar terlipat berada di bawah dagunya.",
+      "action": "f0–7 Mata Ibu beralih dari baki ke sopir. f8–39 Alis terangkat sebelah saat ia bertanya. f40–44 Tahan bibir sedikit terbuka, lembar C tetap di jemari kanan.",
+      "check": "Ibu belum menoleh ke pintu. Pastikan tatapan menunggu jawaban dan mulut menutup sesaat pada suku terakhir siapa.",
+      "need": {"ibu_tahu":"sudah lunas tapi belum tahu siapa yang membayar","C":"kanan Ibu"},
+      "set": {"sopir_tahu":"Ibu ingin tahu pembayarnya"},
+      "plant": [], "pay": []
+    },
+    {
+      "id": "S05", "frames": 75, "cast": ["Ningsih","Darto","Raka"],
+      "camera": "Kembali ke sumbu S01. Susun mata Darto, telapak kirinya, dan tambalan awan di luar pintu dalam satu diagonal. Alihkan fokus ke Raka sambil menahan kamera.",
+      "action": "f0–10 Darto melirik pintu dahulu. f11–32 Ia memutar telapak kiri dari baki ke arah Raka sambil menjawab. f33–47 Fokus berpindah ke jaket kuning. Raka masih menunduk mengurai tali. Ia berdiri menyerong ke pintu sehingga tambalan awan tampak utuh. f48–62 Mata Ibu mengikuti arah tangan, dagu menyusul. f63–74 Setelah melihat tambalan awan, Ibu menarik uang mendekati dompet.",
+      "check": "Jangan tutupi tubuh Raka dengan telapak. Telapak menunjuk orang yang tadi membayar, bukan ke jalan kosong. Pertahankan C di tangan Ibu.",
+      "need": {"sopir_tahu":"Ibu ingin tahu pembayarnya","Raka":"di luar membuka tali payung","C":"kanan Ibu"},
+      "set": {"ibu_tahu":"penumpang berjaket kuning membayarkan ongkosnya","penonton_tahu":"Raka yang baru turun membayarkan ongkos Ibu","sopir_tahu":"Ibu sudah melihat Raka"},
+      "plant": [], "pay": ["jaket_awan"]
+    },
+    {
+      "id": "S06", "frames": 120, "cast": ["Ningsih","Raka"],
+      "camera": "Dari dalam ke pintu. Tiga perempat wajah Ibu dan tangannya di kiri depan, Raka di tengah luar. Bingkai pintu hijau mengapit keduanya. Tahan hingga akhir.",
+      "action": "f0–21 Ibu menyelipkan C ke dompet, melepasnya dan mengangkat jemari kosong. f22–32 Ia menarik napas dan tersenyum. f33–71 Ia memanggil sambil melambai. f48–73 Raka menghentikan gerak payung dan menoleh. f74–97 Ia menempelkan tangan kanan ke dada dan mengangguk. f98–119 Ibu membalas anggukan. Tahan telapak terbuka sampai potong.",
+      "check": "C masuk sebelum tangan kanan melambai. Raka baru menoleh setelah panggilan dimulai. Tali payung ada di kiri, tangan kanan bebas. Akhiri tanpa kalimat tambahan.",
+      "need": {"ibu_tahu":"penumpang berjaket kuning membayarkan ongkosnya","Raka":"di luar membuka tali payung","C":"kanan Ibu","baki":2,"jumlah_lembar":3,"ongkos_terutang":0},
+      "set": {"C":"dompet Ibu","Raka":"di luar membalas salam","raka_tahu":"Ibu tahu dan berterima kasih","penonton_tahu":"Ibu menyimpan uang dan sempat berterima kasih"},
+      "plant": [], "pay": ["tangan_ibu"]
+    }
+  ],
+  "cues": [
+    {"id":"kabin","shot":"S01","start":0,"end":450,"kind":"ambience","description":"Mesin langsam lembut dan tetes air dari talang pasar di kiri. Sambung semua cut tanpa musik atau percakapan lain.","db":-25},
+    {"id":"kertas","shot":"S01","start":3,"end":15,"kind":"fx","description":"Gesek kering dua lembar yang direnggangkan.","db":-12},
+    {"id":"baki","shot":"S01","start":74,"end":85,"kind":"fx","description":"Ujung jari dan dua lembar menyentuh baki plastik sekali.","db":-14},
+    {"id":"turun","shot":"S02","start":10,"end":18,"kind":"fx","description":"Telapak sepatu menapak paving basah di luar.","db":-15},
+    {"id":"ibu_membayar","shot":"S02","start":18,"end":48,"kind":"dialogue","who":"Ningsih","text":"Ini, Pak.","description":"Ringan, perhatikan I pada Ini sambil mendongak.","db":0},
+    {"id":"sopir_menolak","shot":"S03","start":11,"end":52,"kind":"dialogue","who":"Darto","text":"Udah dibayar, Bu.","description":"Tenangkan Ibu. Uji satu bacaan pelan dengan tekanan pada udah, satu lagi ringan pada dibayar.","db":0},
+    {"id":"ibu_bertanya","shot":"S04","start":8,"end":40,"kind":"dialogue","who":"Ningsih","text":"Sama siapa?","description":"Spontan, nada sedikit naik, pertahankan vokal akhir.","db":0},
+    {"id":"sopir_menunjuk","shot":"S05","start":11,"end":63,"kind":"dialogue","who":"Darto","text":"Mas yang baru turun.","description":"Tekankan Mas saat telapak beralih ke pintu. Turunkan nada di akhir.","db":0},
+    {"id":"simpan","shot":"S06","start":6,"end":22,"kind":"fx","description":"Ulangi gesek kertas awal lebih halus ketika uang masuk dompet.","db":-12},
+    {"id":"ibu_menyapa","shot":"S06","start":33,"end":72,"kind":"dialogue","who":"Ningsih","text":"Makasih, Mas!","description":"Suara tersenyum setingkat lebih nyaring ke arah pintu. Biarkan ruang untuk anggukan balasan.","db":0}
+  ],
+  "review": {
+    "version": "v1.1, rencana saja",
+    "alternatives": [
+      "S05 A, pilihan sementara. Telapak sopir menghubungkan baki dengan jaket melalui alih fokus. Uji pada lebar 360 piksel apakah tangan menutupi tambalan.",
+      "S05 B. Bila arah telapak ambigu, pertahankan fokus dalam dan ganti telapak dengan anggukan kepala sopir ke pintu. Jaga durasi serta waktu tatapan Ibu tetap sama."
+    ],
+    "tests": [
+      "Tanpa suara, cek dua tepi uang di S01, celah tangan di S03 dan perubahan fungsi tangan Ibu di S06. Bandingkan tiga frame sebelum dan sesudah kontak.",
+      "Dengarkan mono tanpa gambar untuk membedakan sapaan sopir, pertanyaan Ibu dan panggilan terakhir. Sesuaikan gerak bibir setelah rekaman berizin tersedia.",
+      "Putar gabungan 1×. Target selisih bibir maksimal dua frame dan foley dekat satu frame. Takarir putih bertepi gelap di area aman tanpa menimpa dompet. Periksa ruang tenang 1,6 detik terakhir.",
+      "Belum ada klip, rekaman, pengukuran, penilaian penonton atau tinjauan hasil gambar dan suara."
+    ]
+  }
+}

@@ -1,4 +1,4 @@
-# StoryShorts AI 4.0 beta
+# StoryShorts AI 4.1 beta
 
 Sutradarai animasi vertikal dari ide atau video acuan. Mulai dari apa yang harus dipahami penonton. Buat dan uji adegan paling sulit, lalu rakit episode dengan suara yang sudah dipilih.
 
@@ -9,6 +9,47 @@ Sutradarai animasi vertikal dari ide atau video acuan. Mulai dari apa yang harus
 </p>
 
 **[Panduan agen](skills/direct-story-shorts/SKILL.md) · [Cara produksi dan uji A/B](skills/direct-story-shorts/references/cutroom.md) · [Bedah acuan 4 menit dan hasil pengujian](docs/Jatah-Bapak.md)**
+
+## Workflow produksi untuk AI
+
+Gunakan [panduan workflow](skills/direct-story-shorts/references/workflow.md) dan [perintah untuk agen](AGENTS.md). Mulai dengan instruksi ini di percakapan yang menyertakan video acuan.
+
+> Gunakan $direct-story-shorts untuk membuat satu episode orisinal dengan video terlampir sebagai standar minimum. Pertahankan cakupan dan durasinya. Jalankan workflow sampai seluruh pekerjaan yang bisa dilakukan selesai. Uji adegan tersulit dahulu. Perbaiki setiap kegagalan pada sumbernya dan periksa ulang ekspor terbaru. Tunjukkan bukti dengan waktu putar dan pisahkan hasil teknis dari penilaian penonton.
+
+| Tahap | Bukti untuk melanjutkan |
+|---|---|
+| 1 · Brief | Sasaran, penonton, logika, tampilan dan suara. Bila ada acuan, catat lima momen beserta waktunya. |
+| 2 · Rencana | Jadwal, kontinuitas, durasi, petunjuk dan respons yang masuk akal |
+| 3 · Uji adegan | Klip bagian tersulit, dua pilihan arahan dan hasil pengamatan pada waktu tertentu |
+| 4 · Produksi | Render atau MP4 dari editor, dengan sumber suara dan gambar yang dinyatakan |
+| 5 · Pemeriksaan teknis | Kesesuaian rencana, fps, ukuran, durasi, layar hitam, gambar beku, celah dan tingkat audio |
+| 6 · Tinjauan | Gambar tanpa suara, audio mono, putar gabungan 1×, delapan aspek kreatif dan izin |
+| 7 · Panel | Tiga penonton independen untuk membandingkan hasil akhir dengan acuan |
+| 8 · Penyerahan | Periksa lagi bahwa video, rencana dan bukti masih sesuai versi yang ditinjau |
+
+### Coba dengan cerita 15 detik
+
+Pada [Dua Ongkos](examples/workflow/plan.json), penumpang membayar dua ongkos saat seorang ibu menunduk mencari uang. Sopir menolak uang si ibu. Rencana enam shot melacak siapa yang menyaksikan pembayaran, kapan ibu tahu dan ke mana ketiga lembar uang berpindah.
+
+Jalankan dari root repo dengan Python 3.12. Contoh rencana ini dapat diuji tanpa Blender atau model suara.
+
+```sh
+W=skills/direct-story-shorts/scripts/workflow.py
+python3 "$W" init build/angkot --goal plan --plan examples/workflow/plan.json --brief examples/workflow/brief.json
+python3 "$W" run build/angkot
+```
+
+Hasil yang diharapkan adalah `PLAN_READY` untuk 450 frame pada 30 fps. Lihat lokasi `folder` di `build/angkot/status.json` untuk membuka arahan gambar, jadwal suara, takarir dan perubahan keadaan. Ulangi perintah kedua saja saat meneruskan proyek.
+
+### Baca hasil sebelum menyerahkan
+
+Untuk film gunakan `--goal delivery`, untuk eksperimen gunakan `--goal preview`. Tambahkan `--reference acuan.mp4` jika acuan adalah standar minimum. [Lihat urutan perintah produksi](skills/direct-story-shorts/references/workflow.md). Perintah masing-masing mesin di bawah juga bisa digunakan untuk eksperimen dan menyiapkan aset.
+
+- `WAITING` berarti bukti masih kurang. `REWORK` berarti ada kegagalan yang perlu diperbaiki. `ERROR` menunjukkan masukan atau proses gagal.
+- `PLAN_READY` hanya untuk rencana. `PREVIEW_ONLY` hanya untuk pratinjau. `READY_FOR_DELIVERY` berarti pemeriksaan internal lulus tanpa pembandingan.
+- `UNVERIFIED` berarti panel belum lengkap. `PANEL_PREFERRED_SCENE` atau `PANEL_PREFERRED_FILM` berlaku hanya untuk versi yang dipilih panel tersebut. Identitas penilai, kejujuran catatan dan izin aset tetap memerlukan verifikasi nyata.
+
+[Empat hasil uji](examples/workflow/runs.json) menunjukkan mengapa hasil teknis perlu dibaca bersama tujuan. Rencana 16,8 detik ditolak sebagai episode untuk acuan 248,63 detik. Sebagai pratinjau, video yang sama berhenti di tinjauan karena lembar pengamatan sengaja dibiarkan kosong. Episode 240 detik lolos durasi, tetapi metadata suara demo menghalangi kelulusan produksi. Contoh angkot mencapai tujuan rencana tanpa membuat video.
 
 ## Pilih jenis produksi
 

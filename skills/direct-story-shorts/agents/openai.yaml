@@ -1,7 +1,7 @@
 interface:
   display_name: "StoryShorts AI"
-  short_description: "Animasi 3D, akting, dialog dan uji video dengan acuan"
-  default_prompt: "Gunakan $direct-story-shorts untuk membuat cerita animasi orisinal, merender adegan tersulit, memperbaiki akting dan audio, lalu menguji film terhadap acuanku."
+  short_description: "Workflow video 3D dari brief sampai pengujian hasil"
+  default_prompt: "Gunakan $direct-story-shorts untuk membuat film orisinal sesuai acuan, menjalankan semua pemeriksaan, memperbaiki kegagalan dan melaporkan bukti per adegan."
   icon_small: "assets/icon.svg"
   icon_large: "assets/icon.svg"
 policy:

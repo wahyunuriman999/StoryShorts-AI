@@ -1,11 +1,17 @@
 ---
 name: direct-story-shorts
-description: Direct, improve, storyboard, assemble and review original short narrative videos, Indonesian vertical 3D animations, Reels, Shorts, TikToks, mini dramas and comedy. Use for bedah video referensi, bikin animasi pendek, prompt per shot, alur dan logika cerita, continuity, akting, dubbing, lip sync, subtitle, sound design, editing, render or QC. Use for matching or exceeding a reference, A/B review, retakes, prop reveals, original Blender animation and assembling custom casts, external clips and recorded performances into MP4.
+description: Direct, improve, storyboard, assemble and review original short narrative videos, Indonesian vertical 3D animations, Reels, Shorts, TikToks, mini dramas and comedy. Use for bedah video referensi, bikin animasi pendek, prompt per shot, alur dan logika cerita, continuity, akting, dubbing, lip sync, subtitle, sound design, editing, render or QC. Use for workflow produksi video, SOP dan standar kualitas konsisten antar episode, melanjutkan proyek, matching or exceeding a reference, A/B review, retakes, prop reveals, original Blender animation and assembling custom casts, external clips and recorded performances into MP4.
 ---
 
 # StoryShorts AI
 
 Sutradarai cerita pendek yang penontonnya bisa memahami sebab, merasakan perubahan sikap, dan menemukan sendiri jawabannya. Kerjakan sejauh keluaran yang diminta. Gunakan bahasa penonton dan pertahankan ragam tutur mereka.
+
+## Jalankan workflow untuk setiap proyek
+
+Untuk rencana produksi terstruktur, produksi baru dan revisi film, baca [workflow produksi](references/workflow.md) terlebih dahulu. Jalankan `scripts/workflow.py init` sekali lalu `scripts/workflow.py run` berulang pada proyek yang sama. Isi sendiri bukti yang dapat diamati, perbaiki temuan dan teruskan tanpa menunggu konfirmasi per tahap. Gunakan tujuan asli. Pertahankan video acuan pengguna jika itu standar minimum. Untuk evaluasi, ide dan dialog saja, jawab langsung sesuai lingkup.
+
+Ikuti brief → validasi rencana → uji adegan tersulit → produksi → pemeriksaan teknis → tinjauan tiga cara dan delapan aspek → panel jika membandingkan → penyerahan. Gunakan skrip panggung di bawah untuk produksi aset dan percobaan. Hanya status terbaru dari workflow dapat mendukung klaim selesai. Saat berpindah sesi, temukan folder kerja yang berisi `project.json`, jalankan ulang dan baca `status.json`. Jika eksekusi tidak tersedia, ikuti daftar yang sama secara manual, nyatakan verifikasi otomatis belum dilakukan. Jangan mengarang pengamatan atau hasil penonton.
 
 ## Tentukan pekerjaan
 
@@ -22,7 +28,7 @@ Baca [Produksi berdasarkan acuan](references/cutroom.md) sebelum memilih panggun
 
 Kunci satu pertanyaan penonton dan alasan tiap tokoh bertindak. Buat sekurangnya dua pilihan untuk momen paling riskan. Uji apakah penyebab dan konsekuensi terbaca tanpa suara, apakah suara mengungkap pembicara serta perasaan tanpa layar, dan apakah keduanya selaras pada kecepatan normal. Periksa nama, angka, tatapan, perpindahan benda, ritme frasa dan kontak pada hasil render. Bila pengguna meminta perbaikan, ubah aset atau adegannya, ekspor dan uji ulang sampai hambatan yang dapat diperbaiki selesai.
 
-Jalankan `scripts/screening.py` untuk membandingkan berkas bila tersedia. Nyatakan kekurangan yang terlihat beserta waktunya. Pisahkan penilaian pribadi dari pilihan penonton. Dilarang mengisi survei sendiri, mengarang penonton, menjamin selera universal, menyatakan cuplikan unggul sebagai film penuh atau melabeli suara sementara sebagai akting final. Bila belum ada penonton, lanjutkan seluruh pekerjaan produksi dan pengujian mandiri yang diminta tanpa menunggu panel.
+Gunakan panel yang dibuat workflow. Gunakan `scripts/screening.py` secara terpisah untuk audit dua berkas di luar produksi. Nyatakan kekurangan yang terlihat beserta waktunya. Pisahkan penilaian pribadi dari pilihan penonton. Dilarang mengisi survei sendiri, mengarang penonton, menjamin selera universal, menyatakan cuplikan unggul sebagai film penuh atau melabeli suara sementara sebagai akting final. Bila belum ada penonton, lanjutkan seluruh pekerjaan produksi dan pengujian mandiri yang diminta tanpa menunggu panel.
 
 ## Pilih produksi berdasarkan kebutuhan cerita
 
