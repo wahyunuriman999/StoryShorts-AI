@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruang tonton • A dan B</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.55 system-ui;color:#142833;margin:0 auto;padding:22px;max-width:1000px;background:#f4f3ee}
+h1{letter-spacing:-.05em;line-height:1.05;font-size:clamp(34px,5vw,60px);margin:18px 0}p{max-width:68ch}
+small{letter-spacing:.14em;font-weight:bold;color:#006652}input,textarea,select,button{padding:10px;border-radius:7px;border:1px solid #96aaa8;background:white;font:inherit;max-width:100%}
+fieldset{margin:16px 0;border:none;box-shadow:0 1px 5px #17362b15;padding:16px;background:white;border-radius:12px}
+legend{font-weight:bold;background:#123d40;color:white;padding:5px 13px;border-radius:5px}
+#players{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+video{background:#12262a;width:100%;max-height:65vh;aspect-ratio:9/16;display:block}
+figure{margin:0;text-align:center}figcaption{font-weight:700;font-size:1.35rem}
+button{background:#007560;color:white;font-weight:650;cursor:pointer;margin-top:10px}
+label{display:inline-block;margin:6px 10px 6px 0}input[type=number]{width:7em}
+textarea{width:100%;display:block}#status{font-weight:650;color:#70512a}button:disabled{opacity:.48}
+</style>
+<small>RUANG TONTON · <span id="scope"></span></small>
+<h1>Dua versi, satu keputusan.</h1>
+<p>Pilih kedua video sekaligus. Semua file diproses di perangkat ini. Urutan A dan B sudah diatur. Dengarkan keduanya pada pengaturan volume perangkat yang sama. Hindari mengubah volume di pemutar.</p>
+<input id="pick" type="file" multiple accept="video/*">
+<p role="status" id="status">Menunggu dua video.</p>
+<div id="players">
+<figure><figcaption>A</figcaption><video controls playsinline></video></figure>
+<figure><figcaption>B</figcaption><video controls playsinline></video></figure>
+</div>
+<p>Tonton keduanya sampai selesai pada kecepatan normal. Coba tanpa suara, lalu dengarkan tanpa melihat layar. Jeda di titik yang paling menjelaskan penilaianmu. Gunakan tombol untuk mencatat detik di kedua pemutar.</p>
+<form id="survey">
+<label>Nama samaran <input id="reviewer" minlength="2" maxlength="48" required></label>
+<div id="axes"></div>
+<label><input type="checkbox" id="watched" required> Saya sudah menonton kedua video sampai selesai.</label><br>
+<label><input type="checkbox" id="critical"> Ada kesalahan serius seperti dialog hilang atau alur mustahil.</label>
+<textarea id="reason" placeholder="Jika ada, cantumkan versi, waktu dan masalah yang ditemukan."></textarea>
+<button id="save" disabled>Unduh penilaian</button></form>
+<script>
+const t=__TICKET__, $=id=>document.getElementById(id), videos=Array.from(document.querySelectorAll("video"))
+const order=t.files.map(x=>x.sha256)
+$("scope").textContent=(t.scope==="film"?"FILM":"ADEGAN")+"  /  "+t.screen
+let urls=[], matched=false
+videos.forEach((v,i)=>v.onplay=()=>videos[1-i].pause())
+$("pick").onchange=async()=>{
+  $("save").disabled=true;matched=false
+  for (const v of videos) {v.pause();v.removeAttribute("src");v.load()}
+  urls.forEach(x=>URL.revokeObjectURL(x));urls=[]
+  const fs=Array.from($("pick").files)
+  if(fs.length!==2){$("status").textContent="Pilih dua file sekaligus.";return}
+  $("pick").disabled=true;$("status").textContent="Mencocokkan versi…"
+  try{
+    const pair=[]
+    for(const file of fs){
+      const h=await crypto.subtle.digest("SHA-256",await file.arrayBuffer())
+      const hash=Array.from(new Uint8Array(h),n=>n.toString(16).padStart(2,"0")).join("")
+      const i=order.indexOf(hash)
+      if(i<0||pair[i])throw Error("File tidak cocok dengan pasangan yang dinilai.")
+      pair[i]=file
+    }
+    videos.forEach((v,i)=>{
+      urls[i]=URL.createObjectURL(pair[i]);v.src=urls[i];v.volume=t.files[i].gain
+      if(Math.abs(v.volume-t.files[i].gain)>.001) throw Error("Gunakan peramban desktop yang mendukung pengaturan volume.")
+    })
+    matched=true;$("save").disabled=false;$("status").textContent="Pasangan cocok. Volume sudah disetarakan."
+  }catch(e){$("status").textContent=e.message}
+  finally{$("pick").disabled=false}
+}
+for(const [id,name] of Object.entries(t.axes)){
+  const el=document.createElement("fieldset");el.id=id
+  el.innerHTML='<legend></legend><label>Pilihan <select required><option value="">Pilih</option><option>A</option><option>B</option><option value="=">Setara</option></select></label>'+
+    ["A","B"].map((k,i)=>'<label>'+k+' (detik) <input type="number" min="0" max="'+(t.files[i].seconds-.001)+'" step="any" required></label>').join("")+
+    '<button type="button">Catat waktu A dan B</button><textarea required minlength="12" placeholder="Apa yang terlihat atau terdengar dan apa akibatnya?"></textarea>'
+  el.querySelector("legend").textContent=name
+  el.querySelector("button").onclick=()=>el.querySelectorAll("input").forEach((x,i)=>x.value=Math.max(0,Math.min(videos[i].currentTime,t.files[i].seconds-.01)).toFixed(2))
+  $("axes").append(el)
+}
+$("survey").onsubmit=e=>{
+  e.preventDefault()
+  if(!matched)return
+  const ballot={ticket:t.id,reviewer:$("reviewer").value.trim(),order,watched:$("watched").checked,critical:$("critical").checked,reason:$("reason").value.trim(),votes:{}}
+  if(ballot.critical&&ballot.reason.length<10){$("reason").focus();return}
+  for(const id of Object.keys(t.axes)){
+    const box=$(id),inputs=box.querySelectorAll("input")
+    ballot.votes[id]={winner:box.querySelector("select").value,A:+inputs[0].value,B:+inputs[1].value,why:box.querySelector("textarea").value.trim()}
+  }
+  const link=document.createElement("a")
+  link.href=URL.createObjectURL(new Blob([JSON.stringify(ballot,null,2)],{type:"application/json"}))
+  link.download="vote-"+t.screen+".json"; link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)
+}
+</script></html>

@@ -1,0 +1,29 @@
+{
+  "file": "film.mp4",
+  "width": 432,
+  "height": 768,
+  "fps_avg": 30.0,
+  "seconds_video": 16.8,
+  "review": [],
+  "black_or_freeze": [],
+  "duration_error_frames": 0.0,
+  "audio_gaps": [],
+  "audio": {
+    "integrated_lufs": -16.04,
+    "true_peak_dbtp": -2.57,
+    "lra_lu": 3.4,
+    "channels": 2,
+    "sample_rate": "48000"
+  },
+  "human_review_required": [
+    "plot and knowledge",
+    "face and hands",
+    "mouth sync",
+    "speech clarity on phone",
+    "caption contrast and safe areas",
+    "rights and consent"
+  ],
+  "sha256": "779f804ebaef104d1530ef88547f8eabf079ce561affc69fbe0707612c39c561",
+  "label": "PROTOTYPE",
+  "unique_pose_budget": 504
+}

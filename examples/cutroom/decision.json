@@ -1,0 +1,65 @@
+{
+  "status": "REWORK",
+  "scope": "film",
+  "candidate_sha256": "779f804ebaef104d1530ef88547f8eabf079ce561affc69fbe0707612c39c561",
+  "reference_sha256": "fcfe94c82261b5c2f4372976388fab83594db1651e66e2c0d7f9bef89d7fa027",
+  "reviewers": 0,
+  "pending": 3,
+  "blockers": [
+    "Declared prototype or synthetic stand-in",
+    "Running times differ by over 10%. Compare equivalent edits"
+  ],
+  "results": {
+    "visual": {
+      "better": 0,
+      "equal": 0,
+      "worse": 0
+    },
+    "performance": {
+      "better": 0,
+      "equal": 0,
+      "worse": 0
+    },
+    "story": {
+      "better": 0,
+      "equal": 0,
+      "worse": 0
+    },
+    "timing": {
+      "better": 0,
+      "equal": 0,
+      "worse": 0
+    },
+    "voices": {
+      "better": 0,
+      "equal": 0,
+      "worse": 0
+    },
+    "sound": {
+      "better": 0,
+      "equal": 0,
+      "worse": 0
+    },
+    "reading": {
+      "better": 0,
+      "equal": 0,
+      "worse": 0
+    },
+    "payoff": {
+      "better": 0,
+      "equal": 0,
+      "worse": 0
+    }
+  },
+  "unresolved": [
+    "visual",
+    "performance",
+    "story",
+    "timing",
+    "voices",
+    "sound",
+    "reading",
+    "payoff"
+  ],
+  "retakes": []
+}

@@ -1,0 +1,25 @@
+{
+  "title": "Tunggu Sebentar",
+  "style": "Animasi miniatur. Peron kereta komuter setelah hujan. Lampu putih di gerbong, pantulan jingga di ubin. Tanpa identitas merek. Penjaga di kiri, penumpang di kanan. Tetap di sisi aman pintu hingga kereta berhenti dan pintu terbuka.",
+  "fps": 30,
+  "cast": {
+    "Ari": {"voice": "Ari", "pitch": 1, "pace": 1, "color": "#A2FFF1"},
+    "Ibu": {"voice": "Ibu", "pitch": 1, "pace": 1, "color": "#FFE095"},
+    "Mira": {"voice": "Mira", "pitch": 1, "pace": 1, "color": "#FED2E6"}
+  },
+  "facts": {"birthday": ["Mira", "Ibu"]},
+  "shots": [
+    {"id":"gate", "start":0, "stop":67, "purpose":"Ari mengira Ibu hendak naik sendiri.", "acting":"Pintu kereta yang berhenti terbuka di kiri. Ibu tetap di belakang garis, memeluk kotak kue dengan pita ungu. Ari mempersilakan dari peron.", "camera_note":"Dua tokoh dari seberang bangku, terlihat bagian dalam gerbong yang kosong.", "show":{"invited":["Ari","Ibu","viewer"]}},
+    {"id":"wait", "start":67, "stop":124, "purpose":"Perlihatkan siapa yang ditunggu.", "acting":"Ibu menahan langkah. Mata bergerak ke kanan sebelum dagunya. Tangan menahan pita yang terangkat angin.", "camera_note":"Dekat melalui bahu Ari. Roda troli terdengar lebih awal.", "needs":{"Ibu":["invited"]}, "show":{"waits":["viewer","Ari"]}},
+    {"id":"cart", "start":124, "stop":205, "purpose":"Kenalkan Mira lewat pekerjaannya.", "acting":"Mira datang dari kanan mendorong troli kebersihan, berhenti saat mendengar Ibu. Wajah lelah. Kotak masih di tangan Ibu.", "camera_note":"Ikuti roda lalu naik ke kartu nama Mira, satu arah pandang. Tambahkan nama dari grafis terkontrol.", "needs":{"viewer":["waits"]}, "show":{"arrived":["viewer","Ari","Ibu","Mira"]}},
+    {"id":"box", "start":205, "stop":282, "purpose":"Bayar petunjuk yang ada sejak awal.", "acting":"Ibu memutar kotak. Kini terbaca 'Selamat ulang tahun, Mira'. Pertahankan nama terbuka dua detik. Tidak ada yang berpindah kereta.", "camera_note":"Insert kotak, pita ungu sama. Sisakan bagian bawah untuk takarir.", "needs":{"Ibu":["arrived","birthday"]}, "show":{"birthday":["viewer","Ari"],"gift":["viewer","Mira"]}},
+    {"id":"relief", "start":282, "stop":360, "purpose":"Biarkan Mira menerima perhatian itu.", "acting":"Mira mengunci roda, melepas sarung tangan dan tersenyum sambil menunduk. Ari memberi ruang. Ibu tetap memegang kotak.", "camera_note":"Tahan di Mira dengan ujung pita di latar depan. Suara kereta surut.", "needs":{"Mira":["gift"],"viewer":["birthday"]}}
+  ],
+  "cues": [
+    {"id":"go","who":"Ari","first":16,"stop":78,"text":"Silakan naik, Bu.","direction":"Menawarkan bantuan tanpa mendesak."},
+    {"id":"stay","who":"Ibu","first":85,"stop":139,"text":"Saya tunggu dia.","direction":"Pelan, menahan senyum."},
+    {"id":"ask","who":"Mira","first":163,"stop":201,"text":"Ibu?","direction":"Heran, napas belum pulih."},
+    {"id":"home","who":"Ibu","first":282,"stop":348,"text":"Kita rayain di sini.","direction":"Seperti ajakan sehari-hari."}
+  ],
+  "fx": []
+}

@@ -1,9 +1,9 @@
 interface:
   display_name: "StoryShorts AI"
-  short_description: "Animasi vertikal, tiga peran, dialog Indonesia dan MP4"
-  default_prompt: "Gunakan $direct-story-shorts untuk mengubah ideku menjadi film pendek vertikal dengan hingga tiga tokoh, dialog Indonesia dan subtitle. Uji MP4 dan bandingkan dengan referensi jika tersedia."
-  icon_small: "./assets/icon.svg"
-  icon_large: "./assets/icon.svg"
+  short_description: "Animasi 3D, akting, dialog dan uji video dengan acuan"
+  default_prompt: "Gunakan $direct-story-shorts untuk membuat cerita animasi orisinal, merender adegan tersulit, memperbaiki akting dan audio, lalu menguji film terhadap acuanku."
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
 policy:
   products:
   - chatgpt

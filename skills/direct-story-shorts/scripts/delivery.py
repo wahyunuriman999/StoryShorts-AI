@@ -4,7 +4,7 @@ import numpy as np
 from scipy import signal
 
 
-def direct_voice(wave, rate, role, line, mood):
+def direct_voice(wave, rate, role, line, mood, *, hz=None, contour=None):
     import parselmouth
     from parselmouth.praat import call
 
@@ -27,7 +27,7 @@ def direct_voice(wave, rate, role, line, mood):
     )
     median = np.median(points[:, 1])
     # Retain differences between takes while anchoring each register.
-    target = {"A": 132, "L": 220, "B": 275}[role]
+    target = hz or {"A": 132, "L": 220, "B": 275}[role]
     ratio = np.clip((target / median) ** 0.83, 0.61, 1.12)
     pts = (points[:, 0] - points[0, 0]) / (points[-1, 0] - points[0, 0])
     shape = {
@@ -41,7 +41,12 @@ def direct_voice(wave, rate, role, line, mood):
         shape[-1] = 1.42
     elif line.endswith("!"):
         shape[1] += 1.1
-    curve = np.interp(pts, [0, 0.28, 0.72, 1], shape)
+    if contour is not None:
+        if not 2 <= len(contour) <= 12 or not all(-8 <= d <= 8 for d in contour):
+            raise ValueError("Contour must contain 2 to 12 semitone offsets in [-8,8]")
+        curve = np.interp(pts, np.linspace(0, 1, len(contour)), contour)
+    else:
+        curve = np.interp(pts, [0, 0.28, 0.72, 1], shape)
     values = np.clip(
         median * ratio * (points[:, 1] / median) ** 0.88 * 2 ** (curve / 12), 84, 435
     )

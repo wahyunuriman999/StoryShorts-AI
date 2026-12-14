@@ -1,0 +1,555 @@
+{
+  "title": "Sama-Sama Dua",
+  "version": "v1",
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "style": "Komedi keseharian. Rekam vertikal 9∶16, 1080 × 1920, 30 fps tetap. Loket laundry dengan pintu mesin bulat dan dua kemeja tergantung di belakang. Cahaya jendela lembut dari kiri gambar. Kamera di satu sisi garis Bayu–Rini, kecuali insert tegak lurus. Bayu di kiri depan, Lia selangkah di belakangnya di celah tengah, Rini di kanan balik meja. Tiga orang saja, tanpa pantulan kru. Teks hanya pada properti. Sisakan 25% terbawah untuk takarir dan antarmuka. f dalam arahan dihitung dari nol tiap klip. F pada tabel adalah frame film, akhir eksklusif.",
+  "question": "Cukupkah angka dua untuk membuktikan struk mana yang harus diserahkan Bayu?",
+  "story": {
+    "tujuan": "Bayu ingin cepat mengambil dua kemeja sebelum makan. Rini harus mencocokkan bukti sebelum melepas cucian. Lia, teman Bayu, membawa makan siang dan membantu mencari bukti yang benar.",
+    "sebab": "Sebelum masuk, Bayu menyelipkan salah satu dari dua struk di pegangan kantong makan. Keduanya bertanda 2. Ia mengira yang tersisa di tangan ialah struk cucian. Lia belum membaca struk yang terselip. Semua berbicara jujur.",
+    "risiko": "Rini belum bisa menyerahkan kemeja jika Bayu hanya membawa struk makan siang.",
+    "akhir": "Lia menyodorkan bukti yang benar. Bayu memakai struk ayam untuk menutup matanya karena malu. Gambar terakhir menyisakan dua angka 2, kini dengan arti berbeda."
+  },
+  "cast": {
+    "Bayu": {
+      "look": "Pelanggan berkemeja kotak biru, rambut ikal pendek, gelang hitam di kanan.",
+      "voice": "bayu",
+      "pitch": 1,
+      "pace": 1,
+      "color": "#ADDFFF",
+      "direction": "Suara tengah terang. Sopan, sedikit tergesa. Tekankan dua dengan percaya diri, tanpa menyiratkan ada lelucon."
+    },
+    "Rini": {
+      "look": "Petugas bercelemek hijau tua polos, sanggul rendah, karet kuning di pergelangan kiri.",
+      "voice": "rini",
+      "pitch": 1,
+      "pace": 1,
+      "color": "#ACFFD6",
+      "direction": "Nada rendah nyaman, tenang dan rapi. Layani seperti biasa. Tahan geli, tanyakan pilihan layanan dengan tulus."
+    },
+    "Lia": {
+      "look": "Teman Bayu, kaus bata, kuncir tinggi, kantong kertas cokelat di kiri.",
+      "voice": "lia",
+      "pitch": 1,
+      "pace": 1,
+      "color": "#FFCD98",
+      "direction": "Suara ringan dan akrab. Masuk cepat, lembut sepanjang kalimat, bantu teman tanpa mengejek."
+    }
+  },
+  "props": {
+    "A": "Struk putih dof 10 × 14 cm. Atas angka besar 2 dan bawah AYAM GEPREK dua baris hitam tebal. Lipat separuh bawah ke belakang sehingga hanya angka terlihat. Di meja, arah baca untuk Rini.",
+    "B": "Struk putih dof ukuran sama. Atas angka 2 dan bawah KEMEJA satu baris hitam tebal. Selipkan di bawah tali kantong dengan sisi cetak menghadap kantong. Tetap rata.",
+    "kantong": "Kantong makan siang cokelat, gambar cabai merah kecil di samping, tanpa merek. Tangan kiri Lia memegang tali sepanjang adegan."
+  },
+  "facts": {
+    "pesanDua": [
+      "Bayu",
+      "Lia"
+    ],
+    "simpanB": [
+      "Lia"
+    ],
+    "cekStruk": [
+      "Rini"
+    ],
+    "awalSangkaA": [
+      "Bayu"
+    ]
+  },
+  "initial": {
+    "jumlah": 2,
+    "isiA": "2 AYAM GEPREK",
+    "isiB": "2 KEMEJA",
+    "A": "kanan Bayu, terlipat",
+    "B": "di tali, sisi kosong keluar",
+    "Bayu": "A untuk laundry",
+    "Lia": "B belum dibaca",
+    "Rini": "belum melihat struk",
+    "penonton": "belum tahu",
+    "respons": false
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "frames": 75,
+      "start": 0,
+      "stop": 75,
+      "cast": [
+        "Bayu",
+        "Rini",
+        "Lia"
+      ],
+      "purpose": "Bayu meminta cucian. Tanam dua kertas dalam satu gambar.",
+      "camera": "Medium bertiga dari samping loket, kamera diam setinggi dada. Lihat gelang Bayu serta tali kantong di celah bahu.",
+      "camera_note": "Medium bertiga dari samping loket, kamera diam setinggi dada. Lihat gelang Bayu serta tali kantong di celah bahu.",
+      "acting": "f0–18 Bayu menatap Rini sambil menurunkan A dengan kanan. f19–40 Geser ke tengah, angka 2 menghadap Rini. f41–56 Lepas, jari tetap dekat kertas. f57–74 Rini menatap angka. Lia memegang kantong setinggi dada, punggung B terlihat. Cek — Satu lipatan, dua kertas, dua kemeja di latar. Hindari tulisan makanan.",
+      "action": "f0–18 Bayu menatap Rini sambil menurunkan A dengan kanan. f19–40 Geser ke tengah, angka 2 menghadap Rini. f41–56 Lepas, jari tetap dekat kertas. f57–74 Rini menatap angka. Lia memegang kantong setinggi dada, punggung B terlihat.",
+      "check": "Satu lipatan, dua kertas, dua kemeja di latar. Hindari tulisan makanan.",
+      "needs": {
+        "Bayu": [
+          "pesanDua",
+          "awalSangkaA"
+        ],
+        "Lia": [
+          "simpanB"
+        ]
+      },
+      "show": {
+        "pesananDisebut": [
+          "Bayu",
+          "Rini",
+          "Lia",
+          "viewer"
+        ],
+        "Aterlipat": [
+          "Bayu",
+          "Rini",
+          "Lia",
+          "viewer"
+        ],
+        "BdiTali": [
+          "Lia",
+          "viewer"
+        ]
+      },
+      "need": {
+        "jumlah": 2,
+        "A": "kanan Bayu, terlipat",
+        "B": "di tali, sisi kosong keluar"
+      },
+      "set": {
+        "A": "meja, terlipat",
+        "Rini": "melihat lipatan",
+        "penonton": "dua kemeja, ada A dan B"
+      },
+      "plant": [
+        "angka",
+        "tali"
+      ],
+      "pay": [],
+      "take_b": "Rapatkan komposisi agar punggung kertas di tali terlihat, tetap sertakan ketiga wajah."
+    },
+    {
+      "id": "S02",
+      "frames": 69,
+      "start": 75,
+      "stop": 144,
+      "cast": [
+        "Rini",
+        "Bayu"
+      ],
+      "purpose": "Rini meminta kepastian karena hanya jumlah yang tampak.",
+      "camera": "Medium dekat Rini, bahu biru di tepi kiri. Angka tetap di tengah bawah, pegang fokus pada mata.",
+      "camera_note": "Medium dekat Rini, bahu biru di tepi kiri. Angka tetap di tengah bawah, pegang fokus pada mata.",
+      "acting": "f0–7 Mata Rini naik ke kiri lalu dagu menyusul tiga frame kemudian. f8–57 Ia bertanya sambil mengarahkan telapak kiri ke A. f58–68 Berhenti dua jari dari kertas. Cek — Rini belum menyentuh A. Jangan tersenyum atau mengernyit.",
+      "action": "f0–7 Mata Rini naik ke kiri lalu dagu menyusul tiga frame kemudian. f8–57 Ia bertanya sambil mengarahkan telapak kiri ke A. f58–68 Berhenti dua jari dari kertas.",
+      "check": "Rini belum menyentuh A. Jangan tersenyum atau mengernyit.",
+      "needs": {
+        "Rini": [
+          "cekStruk",
+          "Aterlipat",
+          "pesananDisebut"
+        ]
+      },
+      "show": {
+        "dimintaKonfirmasi": [
+          "Bayu",
+          "Rini",
+          "Lia",
+          "viewer"
+        ]
+      },
+      "need": {
+        "Rini": "melihat lipatan",
+        "A": "meja, terlipat"
+      },
+      "set": {
+        "penonton": "Rini meminta kepastian"
+      },
+      "plant": [],
+      "pay": [],
+      "take_b": "Tetap tanya datar. Pertahankan jeda telapak sebelum kontak."
+    },
+    {
+      "id": "S03",
+      "frames": 66,
+      "start": 144,
+      "stop": 210,
+      "cast": [
+        "Bayu",
+        "Rini"
+      ],
+      "purpose": "Bayu yakin pada angka. Beri ruang bagi Rini membuka kertas.",
+      "camera": "Medium dekat Bayu, ruang pandang ke kanan. Tangan kiri Rini masuk dari kanan. Jaga wajah dan meja dalam fokus.",
+      "camera_note": "Medium dekat Bayu, ruang pandang ke kanan. Tangan kiri Rini masuk dari kanan. Jaga wajah dan meja dalam fokus.",
+      "acting": "f0–11 Bayu mengangguk sekali. f12–32 Telunjuk kanan mendekati 2. f33 Ketuk satu kali di samping angka. f34–48 Tangan kanan Bayu mundur. f49–58 Ibu jari kiri Rini menahan pojok atas A. f59–65 Tangan kanannya mencapai tepi lipatan. Cek — Kontak tunggal pada F177. Karet kuning tetap di kiri Rini. Belum ada tulisan di bawah angka.",
+      "action": "f0–11 Bayu mengangguk sekali. f12–32 Telunjuk kanan mendekati 2. f33 Ketuk satu kali di samping angka. f34–48 Tangan kanan Bayu mundur. f49–58 Ibu jari kiri Rini menahan pojok atas A. f59–65 Tangan kanannya mencapai tepi lipatan.",
+      "check": "Kontak tunggal pada F177. Karet kuning tetap di kiri Rini. Belum ada tulisan di bawah angka.",
+      "needs": {
+        "Bayu": [
+          "dimintaKonfirmasi",
+          "awalSangkaA",
+          "Aterlipat"
+        ],
+        "Rini": [
+          "Aterlipat"
+        ]
+      },
+      "show": {
+        "yakinKarenaDua": [
+          "Bayu",
+          "Rini",
+          "Lia",
+          "viewer"
+        ],
+        "dipegangRini": [
+          "Rini",
+          "viewer"
+        ]
+      },
+      "need": {
+        "A": "meja, terlipat",
+        "Bayu": "A untuk laundry"
+      },
+      "set": {
+        "A": "kiri Rini menahan A terlipat",
+        "penonton": "Bayu hanya memeriksa angka"
+      },
+      "plant": [],
+      "pay": [
+        "angka"
+      ],
+      "take_b": "Gunakan ketukan lebih ringan pada F177, pertahankan jumlah dan titik kontak."
+    },
+    {
+      "id": "S04",
+      "frames": 96,
+      "start": 210,
+      "stop": 306,
+      "cast": [
+        "Rini"
+      ],
+      "purpose": "Perlihatkan bukti kepada penonton dan Rini sebelum siapa pun bereaksi.",
+      "camera": "Insert tegak lurus dari arah baca Rini. Kunci fokus dan pencahayaan, kertas selebar 75% layar. Hanya tangan Rini dan meja.",
+      "camera_note": "Insert tegak lurus dari arah baca Rini. Kunci fokus dan pencahayaan, kertas selebar 75% layar. Hanya tangan Rini dan meja.",
+      "acting": "f0–13 Kiri tetap menahan ujung atas. Kanan menyelip di bawah lipatan. f14–35 Buka ke arah Rini dan ratakan. f36–95 Tahan 2 AYAM GEPREK utuh selama 60 frame. Kedua jari di margin. Bayu masih menatap wajah Rini. Lia melihat kantong. Cek — F246–305 harus terbaca tanpa jeda. Tanpa wajah, ujaran, takarir, tawa, sengatan musik atau gerak tangan yang menandai reaksi. Kedua tangan menyentuh margin sampai cut.",
+      "action": "f0–13 Kiri tetap menahan ujung atas. Kanan menyelip di bawah lipatan. f14–35 Buka ke arah Rini dan ratakan. f36–95 Tahan 2 AYAM GEPREK utuh selama 60 frame. Kedua jari di margin. Bayu masih menatap wajah Rini. Lia melihat kantong.",
+      "check": "F246–305 harus terbaca tanpa jeda. Tanpa wajah, ujaran, takarir, tawa, sengatan musik atau gerak tangan yang menandai reaksi. Kedua tangan menyentuh margin sampai cut.",
+      "needs": {
+        "Rini": [
+          "dipegangRini",
+          "yakinKarenaDua"
+        ],
+        "viewer": [
+          "yakinKarenaDua"
+        ]
+      },
+      "show": {
+        "isiAyam": [
+          "Rini",
+          "viewer"
+        ]
+      },
+      "need": {
+        "jumlah": 2,
+        "A": "kiri Rini menahan A terlipat",
+        "isiA": "2 AYAM GEPREK",
+        "Rini": "melihat lipatan",
+        "respons": false
+      },
+      "set": {
+        "A": "terbuka, ditahan Rini",
+        "Rini": "membaca ayam",
+        "penonton": "A struk makanan"
+      },
+      "plant": [
+        "ayam"
+      ],
+      "pay": [],
+      "take_b": "Coba bingkai lebih rapat, lebar kertas 85%. Isi terlihat mulai F246 dan tidak tertutup hingga akhir. Sisakan pantulan cahaya di meja saja.",
+      "evidence": [
+        {
+          "fact": "isiAyam",
+          "ready": 305,
+          "cue": "v04"
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "frames": 90,
+      "start": 306,
+      "stop": 396,
+      "cast": [
+        "Rini"
+      ],
+      "purpose": "Rini memproses pesanan absurd dengan kesopanan penuh.",
+      "camera": "Close-up dari posisi S02. Mulai pada mata tertunduk, akhiri saat ia menunggu jawaban ke kiri.",
+      "camera_note": "Close-up dari posisi S02. Mulai pada mata tertunduk, akhiri saat ia menunggu jawaban ke kiri.",
+      "acting": "f0–3 Mata Rini naik dari struk ke Bayu. f4–11 Dagu mengikuti, satu alis naik. f12–41 Ucapkan kata pertama serius. f42–47 Jeda. f48–86 Tawarkan layanan sambil melepas kedua ujung struk. f87–89 Tahan wajah datar. Cek — Gerak mata pertama F306. Jangan mulai reaksi pada insert. Bayu dan Lia di luar bingkai mendengar pertanyaan. A tetap terbuka di meja.",
+      "action": "f0–3 Mata Rini naik dari struk ke Bayu. f4–11 Dagu mengikuti, satu alis naik. f12–41 Ucapkan kata pertama serius. f42–47 Jeda. f48–86 Tawarkan layanan sambil melepas kedua ujung struk. f87–89 Tahan wajah datar.",
+      "check": "Gerak mata pertama F306. Jangan mulai reaksi pada insert. Bayu dan Lia di luar bingkai mendengar pertanyaan. A tetap terbuka di meja.",
+      "needs": {
+        "Rini": [
+          "isiAyam",
+          "pesananDisebut"
+        ],
+        "viewer": [
+          "isiAyam"
+        ]
+      },
+      "show": {
+        "dengarAyam": [
+          "Bayu",
+          "Rini",
+          "Lia",
+          "viewer"
+        ],
+        "Alepas": [
+          "Bayu",
+          "Rini",
+          "viewer"
+        ],
+        "tahuAdanyaAyam": [
+          "Lia",
+          "Bayu"
+        ]
+      },
+      "need": {
+        "A": "terbuka, ditahan Rini",
+        "Rini": "membaca ayam",
+        "penonton": "A struk makanan",
+        "respons": false
+      },
+      "set": {
+        "A": "terbuka di meja",
+        "respons": true,
+        "Bayu": "A ternyata makanan",
+        "Lia": "harus cek B",
+        "penonton": "Rini menggoda Bayu"
+      },
+      "plant": [],
+      "pay": [
+        "ayam"
+      ],
+      "take_b": "Hilangkan gerak alis. Angkat mata tetap di F306 lalu jaga bibir netral sampai suara F318."
+    },
+    {
+      "id": "S06",
+      "frames": 69,
+      "start": 396,
+      "stop": 465,
+      "cast": [
+        "Lia",
+        "Bayu"
+      ],
+      "purpose": "Lia menemukan struk satunya. Bayu juga melihat nama barang yang benar.",
+      "camera": "Medium dekat pada Lia melalui tepi bahu Bayu. Turunkan bingkai sampai kantong. Tahan B di tengah setinggi dada.",
+      "camera_note": "Medium dekat pada Lia melalui tepi bahu Bayu. Turunkan bingkai sampai kantong. Tahan B di tengah setinggi dada.",
+      "acting": "f0–12 Lia melirik tali lalu menunduk. f13–23 Jepit B dengan kanan dan tarik ke atas. f24–35 Baca sisi yang menghadap dirinya, putar ke Bayu dan kamera. f36–68 Tahan 2 KEMEJA di tengah. Bayu menunduk membacanya. Tangan kiri Lia tetap pada kantong. Cek — Gunakan B yang sama sejak S01. Pastikan teks tegak dan tak terhalang. A tetap di meja. Rini di luar gambar.",
+      "action": "f0–12 Lia melirik tali lalu menunduk. f13–23 Jepit B dengan kanan dan tarik ke atas. f24–35 Baca sisi yang menghadap dirinya, putar ke Bayu dan kamera. f36–68 Tahan 2 KEMEJA di tengah. Bayu menunduk membacanya. Tangan kiri Lia tetap pada kantong.",
+      "check": "Gunakan B yang sama sejak S01. Pastikan teks tegak dan tak terhalang. A tetap di meja. Rini di luar gambar.",
+      "needs": {
+        "Lia": [
+          "simpanB",
+          "dengarAyam"
+        ],
+        "Bayu": [
+          "dengarAyam"
+        ],
+        "viewer": [
+          "BdiTali"
+        ]
+      },
+      "show": {
+        "isiKemeja": [
+          "Lia",
+          "Bayu",
+          "viewer"
+        ]
+      },
+      "need": {
+        "B": "di tali, sisi kosong keluar",
+        "isiB": "2 KEMEJA",
+        "Lia": "harus cek B",
+        "A": "terbuka di meja"
+      },
+      "set": {
+        "B": "di kanan Lia, terbuka",
+        "Lia": "menemukan struk laundry",
+        "Bayu": "sadar kedua struk tertukar",
+        "penonton": "B struk laundry"
+      },
+      "plant": [],
+      "pay": [
+        "tali"
+      ],
+      "take_b": "Arahkan kertas lebih sejajar sensor. Pertahankan tangan pemegang dan durasi terbaca."
+    },
+    {
+      "id": "S07",
+      "frames": 75,
+      "start": 465,
+      "stop": 540,
+      "cast": [
+        "Lia",
+        "Bayu",
+        "Rini"
+      ],
+      "purpose": "Bukti yang benar maju, yang keliru jadi tempat bersembunyi.",
+      "camera": "Medium rapat bertiga dari posisi awal. Rini di tepi kanan, Bayu kiri, B di celah tengah. Tahan kamera.",
+      "camera_note": "Medium rapat bertiga dari posisi awal. Rini di tepi kanan, Bayu kiri, B di celah tengah. Tahan kamera.",
+      "acting": "f0–16 Lia menyodorkan B ke arah Rini sambil tetap menjepitnya. Bayu melirik A. f17–33 Ia menjepit tepi atas A dengan kanan. f34–54 Angkat A terbuka, putar sisi cetak ke kamera. Tepi bawah tepat di bawah mata Bayu. Lia menaikkan B ke tinggi A. f55–74 Tahan mulut Bayu yang menahan senyum di bawah dua angka yang sejajar. Rini membaca B. Cek — B tetap di kanan Lia. A di tangan kanan Bayu. Kedua struk tegak, sejajar, jangan tutup mulut Bayu atau tulisan. Potong langsung di F540.",
+      "action": "f0–16 Lia menyodorkan B ke arah Rini sambil tetap menjepitnya. Bayu melirik A. f17–33 Ia menjepit tepi atas A dengan kanan. f34–54 Angkat A terbuka, putar sisi cetak ke kamera. Tepi bawah tepat di bawah mata Bayu. Lia menaikkan B ke tinggi A. f55–74 Tahan mulut Bayu yang menahan senyum di bawah dua angka yang sejajar. Rini membaca B.",
+      "check": "B tetap di kanan Lia. A di tangan kanan Bayu. Kedua struk tegak, sejajar, jangan tutup mulut Bayu atau tulisan. Potong langsung di F540.",
+      "needs": {
+        "Lia": [
+          "isiKemeja"
+        ],
+        "Bayu": [
+          "isiKemeja",
+          "dengarAyam",
+          "Alepas"
+        ],
+        "viewer": [
+          "isiAyam",
+          "isiKemeja"
+        ]
+      },
+      "show": {
+        "buktiBenarDitunjukkan": [
+          "Bayu",
+          "Rini",
+          "Lia",
+          "viewer"
+        ],
+        "isiKemeja": [
+          "Rini"
+        ]
+      },
+      "need": {
+        "jumlah": 2,
+        "B": "di kanan Lia, terbuka",
+        "A": "terbuka di meja",
+        "Bayu": "sadar kedua struk tertukar",
+        "Lia": "menemukan struk laundry",
+        "respons": true
+      },
+      "set": {
+        "A": "kanan Bayu, menutup mata",
+        "B": "kanan Lia, menghadap Rini",
+        "Rini": "membaca kemeja",
+        "penonton": "dua struk tertukar karena angka sama"
+      },
+      "plant": [],
+      "pay": [],
+      "take_b": "Biarkan senyum Bayu lebih tipis. Dua struk tetap sejajar dan menghadap kamera di akhir."
+    }
+  ],
+  "cues": [
+    {
+      "id": "v01",
+      "who": "Bayu",
+      "shot": "S01",
+      "kind": "dialogue",
+      "first": 7,
+      "stop": 62,
+      "start": 7,
+      "end": 62,
+      "text": "Dua kemeja, Mbak.",
+      "db": 0,
+      "description": "Buka ringan, tegas di dua. Bibir rapat saat Mbak.",
+      "direction": "Buka ringan, tegas di dua. Bibir rapat saat Mbak.",
+      "baseline": 0.765
+    },
+    {
+      "id": "v02",
+      "who": "Rini",
+      "shot": "S02",
+      "kind": "dialogue",
+      "first": 83,
+      "stop": 133,
+      "start": 8,
+      "end": 58,
+      "text": "Ini struknya, Mas?",
+      "db": 0,
+      "description": "Tanya ringan, naik sedikit pada Mas. Belum curiga.",
+      "direction": "Tanya ringan, naik sedikit pada Mas. Belum curiga.",
+      "baseline": 0.765
+    },
+    {
+      "id": "v03",
+      "who": "Bayu",
+      "shot": "S03",
+      "kind": "dialogue",
+      "first": 149,
+      "stop": 197,
+      "start": 5,
+      "end": 53,
+      "text": "Iya. Tuh, dua.",
+      "db": 0,
+      "description": "Beri jeda sesudah Iya. Ketuk saat dua.",
+      "direction": "Beri jeda sesudah Iya. Ketuk saat dua.",
+      "baseline": 0.765
+    },
+    {
+      "id": "v04",
+      "who": "Rini",
+      "shot": "S05",
+      "kind": "dialogue",
+      "first": 318,
+      "stop": 348,
+      "start": 12,
+      "end": 42,
+      "text": "Ayamnya...",
+      "db": 0,
+      "description": "Tetap profesional. Coba juga dengan sedikit napas tertahan. Sambungkan ke v05.",
+      "direction": "Tetap profesional. Coba juga dengan sedikit napas tertahan. Sambungkan ke v05.",
+      "baseline": 0.765
+    },
+    {
+      "id": "v05",
+      "who": "Rini",
+      "shot": "S05",
+      "kind": "dialogue",
+      "first": 354,
+      "stop": 393,
+      "start": 48,
+      "end": 87,
+      "text": "mau disetrika?",
+      "db": 0,
+      "description": "Naikkan nada di akhir, seolah mengonfirmasi layanan. Tanpa cekikikan.",
+      "direction": "Naikkan nada di akhir, seolah mengonfirmasi layanan. Tanpa cekikikan.",
+      "baseline": 0.765
+    },
+    {
+      "id": "v06",
+      "who": "Lia",
+      "shot": "S07",
+      "kind": "dialogue",
+      "first": 471,
+      "stop": 520,
+      "start": 6,
+      "end": 55,
+      "text": "Nih, yang kemeja.",
+      "db": 0,
+      "description": "Tekankan kemeja, bantu Bayu tanpa menyindir. Akhiri sebelum pose akhir.",
+      "direction": "Tekankan kemeja, bantu Bayu tanpa menyindir. Akhiri sebelum pose akhir.",
+      "baseline": 0.765
+    }
+  ],
+  "score": [],
+  "fx": [],
+  "stems": {
+    "room.wav": "Stereo 48 kHz PCM16, F0–539. Mesin berputar jauh, tanpa suara orang atau musik.",
+    "foley.wav": "Stereo 48 kHz PCM16, F0–539. F19 geser kertas, F177 ketuk, F224 buka lipatan, F409 tarik struk, F499 kertas terangkat. Sisakan hanya dengung saat membaca A."
+  },
+  "review": {
+    "status": "Rencana. Rekaman asli, gambar, sinkron bibir, uji di ponsel, dengar tanpa gambar, uji gabungan serta ekspor masih menunggu produksi.",
+    "pengujian": "Prioritaskan S03 sampai S05. Tonton pada lebar 360 px tanpa suara. F246–305 harus menampilkan 2 AYAM GEPREK utuh. Reaksi paling awal F306. Uji celah sebelum kata disetrika. Hindari tawa pengiring."
+  }
+}

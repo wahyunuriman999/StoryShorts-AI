@@ -1,6 +1,50 @@
-# StoryShorts AI 3.0 beta
+# StoryShorts AI 4.0 beta
 
-Buat animasi vertikal dari ide berbahasa Indonesia. Agen menyusun cerita, menentukan kamera, gerak, dialog dan jeda, lalu merender MP4 yang bisa diperiksa per adegan.
+Sutradarai animasi vertikal dari ide atau video acuan. Mulai dari apa yang harus dipahami penonton. Buat dan uji adegan paling sulit, lalu rakit episode dengan suara yang sudah dipilih.
+
+<p align="center">
+  <img src="docs/frames/jatah.jpg" alt="Aturan promo di dekat donat" width="30%">
+  <img src="docs/frames/nina.jpg" alt="Nina memeriksa penyamaran" width="30%">
+  <img src="docs/frames/kumis.jpg" alt="Kumis pelanggan terlepas sebelah" width="30%">
+</p>
+
+**[Panduan agen](skills/direct-story-shorts/SKILL.md) · [Cara produksi dan uji A/B](skills/direct-story-shorts/references/cutroom.md) · [Bedah acuan 4 menit dan hasil pengujian](docs/Jatah-Bapak.md)**
+
+## Pilih jenis produksi
+
+| Kebutuhan | Rencana | Aset |
+|---|---|---|
+| Komedi pelanggan yang menyamar | [Jatah Bapak](skills/direct-story-shorts/assets/jatah.json) | Blender membuat tokoh, properti, tangan, ekspresi, lampu dan kamera. Contoh suara sintetis hanya untuk prototipe. |
+| Tokoh dan lokasi bebas | [Tunggu Sebentar](skills/direct-story-shorts/assets/peron-hujan.json) atau [Sama-Sama Dua](examples/cutroom/struk.json) | Sediakan klip final per shot, WAV per dialog dan lapisan suara. Pilih pengambilan gambar lewat kolom `take`. |
+| Keluarga dan sinyal cahaya | [Tiga Kedipan](skills/direct-story-shorts/assets/pulang.json) | Renderer C++ untuk tiga tokoh di dermaga. |
+| Kedai atau peron dua tokoh | [Bayar Pakai Apa?](skills/direct-story-shorts/assets/kedai.json) | Panggung Blender dengan gerak yang diprogram per pose. |
+
+> Gunakan $direct-story-shorts. Buat komedi 18 detik tentang dua struk tertukar. Penonton perlu membaca buktinya sebelum pegawai bicara. Uji dari layar ponsel tanpa suara, lalu dari suara saja. Tunjukkan revisi jika bukti terlambat atau reaksi mendahului penyebab.
+
+Dari direktori repo di Linux atau WSL, siapkan Python 3.12 dalam lingkungan virtual, FFmpeg dengan x264, FFprobe dan Blender 4.3 untuk merender toko.
+
+```sh
+S=skills/direct-story-shorts
+python3 -m pip install -r "$S/scripts/requirements.txt"
+python3 "$S/scripts/cutroom.py" examples/cutroom/struk.json --backend clips --check --out build/struk
+python3 "$S/scripts/cutroom.py" "$S/assets/jatah.json" --check --out build/cek
+python3 "$S/scripts/demo_voice.py" --out models
+python3 "$S/scripts/cutroom.py" "$S/assets/jatah.json" --model models/id_ID-news_tts-medium.onnx --out build/donat --boards
+python3 "$S/scripts/cutroom.py" "$S/assets/jatah.json" --out build/donat --resume
+```
+
+Lihat `takes.md` dan `continuity.json` sebelum mengambil gambar. Untuk produksi gunakan suara dengan izin yang sesuai. Periksa [asal dan ketentuan demo suara](https://huggingface.co/rhasspy/piper-voices/blob/main/id/id_ID/news_tts/medium/MODEL_CARD). Untuk peredaman noise, pasang OIDN dan tambahkan `--denoise` pada kedua perintah render seperti di panduan.
+
+## Tentukan apa yang perlu direvisi
+
+```sh
+python3 "$S/scripts/screening.py" prepare acuan.mp4 kandidat.mp4 --scope film --out build/panel
+python3 "$S/scripts/screening.py" judge acuan.mp4 kandidat.mp4 --out build/panel --ballots vote-1.json vote-2.json vote-3.json
+```
+
+Gunakan `--scope scene` untuk dua cuplikan sebanding. `--prototype` menandai pengganti sementara. Kode keluar 2 berarti ada revisi atau penilaian yang tertunda. Tiga formulir HTML lokal menukar posisi A/B, mencocokkan isi berkas dan menyeimbangkan tingkat audio. Pada setiap aspek, penilai mencatat dua waktu dan alasan. Baca daftar revisi di `decision.json`. Hanya nyatakan preferensi panel pada versi dan lingkup yang benar-benar mereka tonton. Tes otomatis tidak membuktikan mutu artistik.
+
+## Katalog episode
 
 <p align="center">
   <img src="docs/frames/serah.jpg" alt="Laras menyerahkan lentera kepada Bimo" width="30%">
